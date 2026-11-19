@@ -114,6 +114,12 @@ This is an observation about specific local checks, not an estimate of the natur
 
 ## 8. Joint Application and Limits
 
+The Book has a firm canonical foundation, with the primary contract at its apex: the system's highest commitments, rights, limits of authority, and responsibilities. Additional layers differ in mutability, change procedure, allocation of responsibility, and verification requirements. They may contain adopted project provisions, working decisions, implementation, hypotheses, and observations. This does not prescribe a fixed number of layers or a scheme of data access.
+
+Layers may be heterogeneous and contain structures of connected elements. Mutability, authority, responsibility, and verification rules may differ between parts of one layer; significant relationships occur both within and between layers.
+
+A more mutable layer does not gain authority to rewrite the primary contract or canon on its own. A discovered defect gives grounds for authorized revision and dependency checks. A protected change procedure preserves commitments while permitting justified revision. Mutability and evidential support differ: an observation may refute a factual claim in the canon, but does not authorize changing commitments. Repetition does not turn a hypothesis into canon.
+
 Suppose a report is prepared faster, but its recipient notices that an essential condition has disappeared. Optimization requires comparison of the overall result and costs; the critical comment helps uncover the missing criterion; conversation clarifies the condition and its correction. A separate basis of criteria helps detect the loss of a known requirement; the structure description identifies the transition where it stopped being considered. If a new capability emerges, Hello World can serve as an image of that transition. The substantive result is established through a separate check.
 
 The six subjects are related, but the presence of one does not prove the others. A written chapter does not establish deployment; a participant's opinion does not establish a fact; agreement among documents does not establish the truth of their common premise. Completeness criteria are relative to the intent, task, and stage.

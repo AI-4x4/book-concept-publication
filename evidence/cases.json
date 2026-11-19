@@ -1,0 +1,94 @@
+{
+  "schema": "book-public-evidence-v1",
+  "as_of": "2026-11-19",
+  "status": "EDITORIAL_REVIEW_CANDIDATE",
+  "independent_review": false,
+  "cases": [
+    {
+      "id": "NT-01",
+      "project": "NeuroTeacher",
+      "historical_review": "2026-09-17",
+      "kind": "documentary_change_review",
+      "candidate": "CAN-005 v2",
+      "candidate_bytes": 4916,
+      "candidate_sha256": "a028f65d32507036180fa23749a3f1b4780f4d31bc5637a09160ea450ecf5f26",
+      "source_manifest_sha256": "0ddd58c689c559d932280fc961be166a59116049b598a4a19b97d479467728c8",
+      "rechecked_historical_files": 4,
+      "source_access": "Historical project originals not included",
+      "claim_limit": "Document consistency and exact adopted text; no learner-outcome or auditor-independence evaluation"
+    },
+    {
+      "id": "SL-01",
+      "project": "SalesLab",
+      "decision": "D01",
+      "decision_date": "2026-10-15",
+      "package": "candidate-3-I08",
+      "rechecked_on": "2026-11-19",
+      "files_checked": 10,
+      "matching_files": 10,
+      "pins": [
+        {
+          "file": "BOOK.md",
+          "sha256": "afca81a13156abfc6dadd281e0ecfba0e63c4eb635f8f9b8449288a2b838b787",
+          "matches_pinned": true
+        },
+        {
+          "file": "BOOK-SYSTEM.md",
+          "sha256": "c6617290dcfab3844ee03fa75d7b9e23b4c184f7eaa4cf163e7b98c6a8646373",
+          "matches_pinned": true
+        },
+        {
+          "file": "book-system.json",
+          "sha256": "e3ea925fe668c5b93d22056a6be0ce4495b03cfdf2a0225aaba477155678fcd1",
+          "matches_pinned": true
+        },
+        {
+          "file": "graph.json",
+          "sha256": "a3bea4b4da2a7c806bd0585d598a883db039384d80173acf351aad5d8d8a6e1c",
+          "matches_pinned": true
+        },
+        {
+          "file": "graph.sqlite",
+          "sha256": "cccec4c684e4f0b83e356f00da89a0e48151fd917215fae05dc28afbf022ebf8",
+          "matches_pinned": true
+        },
+        {
+          "file": "SOURCES.md",
+          "sha256": "70659a3907c8f3f69587a1ec4ace46edafb8c41e37e6f3de2c8ad0aa746823a5",
+          "matches_pinned": true
+        },
+        {
+          "file": "books/data.md",
+          "sha256": "42c0bc65465fecfc89212e0f6b03799883a25fa19d38607300557c74959a6493",
+          "matches_pinned": true
+        },
+        {
+          "file": "books/communication.md",
+          "sha256": "b5566c1eefece37749570b597f4fbaf9d8a2c6e9928cc29805161537ec4465b3",
+          "matches_pinned": true
+        },
+        {
+          "file": "books/execution.md",
+          "sha256": "29ab1dbb627bfff19607b20c52f382371678a5e774e17e4884b3d132bf7d8d88",
+          "matches_pinned": true
+        },
+        {
+          "file": "books/task-template.md",
+          "sha256": "55f9e1d826de9257eb0dedaa67e4fd961df8b727725f6235b724212c111652ab",
+          "matches_pinned": true
+        }
+      ],
+      "source_access": "Historical project originals not included",
+      "claim_limit": "Local adopted documentary foundation; not product acceptance or current server deployment"
+    }
+  ],
+  "demonstration": {
+    "ru": "ru/DEMO.md",
+    "en": "en/DEMO.md",
+    "kind": "constructed_open_exercise",
+    "expected_answers_public": true,
+    "comparative_study": false
+  },
+  "human_scientific_verification": "PENDING",
+  "note": "Checksums identify exact versions; they do not establish the contents of originals unavailable to the reader."
+}

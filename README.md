@@ -2,6 +2,18 @@
 
 Альберт Тома · Albert Toma
 
+## Выберите способ знакомства / Choose where to begin
+
+- **Понятно и с примерами:** [Книга простыми словами](ru/BOOK-FOR-EVERYONE.html) · [PDF](ru/BOOK-FOR-EVERYONE.pdf).
+- **Концепция, система и реальные случаи:** [основной профессиональный текст](ru/PAPER.html) · [PDF](ru/PAPER.pdf) · [Word](ru/PAPER.docx).
+- **Проверить детали:** [свидетельства](ru/EVIDENCE.html) · [открытая демонстрация](ru/DEMO.html) · [карта случаев](evidence/cases.json).
+- **Полное справочное изложение:** [русский](ru/BOOK.html) · [English](en/BOOK.html). English companion: [evidence](en/EVIDENCE.html), [demonstration](en/DEMO.html).
+
+Текущий комплект от 19 ноября 2026 года — редакционный кандидат для авторского просмотра. Случаи применения, учебные примеры и исследовательские вопросы обозначены отдельно.
+
+The November 19, 2026 package is an editorial candidate for author review. Application cases, teaching examples and research questions are distinguished.
+
+
 Книга — способ сохранять и развивать замысел при передаче, принятии решений и воплощении. Полная редакция объясняет устройство подхода, показывает применение на трёх развёрнутых примерах и рассматривает проверку, пересмотр и накопление ошибок.
 
 The Book is an approach to preserving and developing intent through communication, decisions, and implementation. The full edition explains the approach, develops three worked examples, and examines evaluation, revision, and error accumulation.
@@ -55,3 +67,35 @@ Hello World as a development of the Book concept; system optimization; the human
 ## Благодарности / Acknowledgements · 6 November 2026
 
 - [Благодарности по-русски](ru/ACKNOWLEDGEMENTS.md) · [Acknowledgements in English](en/ACKNOWLEDGEMENTS.md)
+
+
+## Уточнённое устройство и читательская редакция / Clarified structure and reader edition
+
+- [Каноническое основание и слои / Foundation and layers](CORRECTION-2026-11-04-CANON.md).
+- [Неоднородность слоёв и структуры / Heterogeneous layers and structures](CORRECTION-2026-11-05-STRUCTURES.md).
+- [Книга простыми словами](ru/BOOK-FOR-EVERYONE.md) · [В браузере](ru/BOOK-FOR-EVERYONE.html) · [PDF](ru/BOOK-FOR-EVERYONE.pdf).
+- [Состав согласованной редакции от 7 ноября / Alignment dated November 7](CHANGES-2026-11-07.md).
+
+Читательская редакция подготовлена на русском. Полная и краткая концепции, примеры и образец доступны на русском и английском. Исходная редакция сохраняет дату 1 ноября 2026 года.
+
+The reader edition is in Russian. The full and short concepts, examples, and outline are available in Russian and English. The original edition remains dated November 1, 2026.
+
+
+## Развитие самой технологии / Development of the Technology Itself · 19 November 2026
+
+[Состав дополнения / Supplement contents](CHANGES-2026-11-19.md). Выбор доработок по реестру фактически решаемых задач, самоприменение, стабилизация и преемственность при ReBook включены в краткую, полную и читательскую редакции с разной подробностью. / Improvement selection based on a registry of tasks actually being addressed, self-application, stabilization, and continuity in the ReBook direction are included at different levels of detail in the brief, full, and reader editions.
+
+
+Возможность применения универсального общего алгоритма раскрыта отдельно: общий переход от замысла к результату допускает разные предметные методы и формы воплощения. Добавлено применение других общих решений — алгоритмов, процедур, моделей, модулей и платформ — с проверкой конкретизации, обязательных свойств, применимости и полной стоимости.
+
+The use of a universal general algorithm is explained separately: a common path from intent to outcome permits different domain methods and forms of implementation. Other general solutions—algorithms, procedures, models, modules, and platforms—are included with checks of specialization, mandatory properties, applicability, and full cost.
+
+
+Добавлено применение вне вычислительной среды: работа людей и результаты в физическом мире, включая бумажную Книгу. Полная редакция дополнена датированным разделом о Кене, Лео, Фордже, Рикардо, NeuroTeacher, SalesLab и Мирах с наблюдаемым масштабом и границами подтверждения. Краткая и читательская редакции дают сжатое объяснение.
+
+Applications outside computing are now explicit: human work and outcomes in the physical world, including a paper Book. The full edition adds a dated account of Ken, Leo, Forge, Ricardo, NeuroTeacher, SalesLab and Worlds, with observed scale and evidence limits. The brief and reader editions provide a concise explanation.
+
+
+Уточнение примеров: отдельно включён Codex текущей сессии; описание Лео дополнено датированными сведениями о составе инструкций. Предположение автора о наибольшей сложности Лео сохранено как оценка. Упомянуты агенты Александра — прежде всего Ава, а также Марк, Макс и Виктор.
+
+Application examples now include Codex in the current session separately; Leo’s description includes dated instruction-composition findings. The author’s view of Leo as the most complex remains an assessment. Alexander’s agents Ava, Mark, Max and Victor are mentioned, with Ava first.

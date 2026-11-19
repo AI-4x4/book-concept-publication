@@ -18,6 +18,16 @@ If the task concerns a company, where is its Book: separate or combined with the
 
 What do the key terms mean? What information has been checked, and under what conditions? What is an assumption? What remains unknown?
 
+## Primary Contract, Canon, and Mutability
+
+Where is the primary contract at the apex of the canonical foundation? What commitments, rights, and limits concerning control, resources, and responsibility does it set? Which provisions belong to the canon, and who may revise them?
+
+Which additional layers does this task need, and how mutable are they? For a significant provision, state: layer and scope; grounds and status; who changes, executes, checks, and restores; limits of autonomy; compatibility checks and consequences of change. Define audience and access separately.
+
+How is a working decision checked against the foundation? How does a finding in a more mutable layer enter authorized review without automatically rewriting the canon? How are commitments preserved and dependencies updated after adoption? Which propositions are hypotheses, which are observations, and what could refute a factual premise?
+
+What structures does each layer contain: elements, groups, internal parts, and relationships? How is the layer heterogeneous: which parts differ in mutability, authority, responsibility, and verification procedure? Which relationships within and between layers would a change affect?
+
 ## Root Grounds and Derived Materials
 
 Which Book is the root reference for this system and scope? Which version applies? Which specifications, architectural descriptions, plans, and checks are derived from it? Where are their grounds, assumptions, and adoption statuses? Which original evidence is retained separately?

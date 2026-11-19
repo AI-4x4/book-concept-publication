@@ -26,6 +26,14 @@ The Book is the system's root source of truth (SoT). Specifications, architectur
 
 Root status does not mean infallibility. Original evidence retains its own provenance, and an observed result may contradict the documented description. A discrepancy calls for checking both the derived material and its grounds. A revision to the Book adopted by an authorized decision requires checking the affected derived materials and consequences. Agreement among documents derived from one error is not independent confirmation.
 
+## Canonical Foundation and Layers
+
+The Book has a firm canonical foundation, with the primary contract at its apex: the system's highest commitments, rights, limits of authority, and responsibilities. Additional layers differ in mutability, change procedure, allocation of responsibility, and verification requirements. They may contain adopted project provisions, working decisions, implementation, hypotheses, and observations. This does not prescribe a fixed number of layers or a scheme of data access.
+
+Layers may be heterogeneous and contain structures of connected elements. Mutability, authority, responsibility, and verification rules may differ between parts of one layer; significant relationships occur both within and between layers.
+
+A more mutable layer does not gain authority to rewrite the primary contract or canon on its own. A discovered defect gives grounds for authorized revision and dependency checks. A protected change procedure preserves commitments while permitting justified revision. Mutability and evidential support differ: an observation may refute a factual claim in the canon, but does not authorize changing commitments. Repetition does not turn a hypothesis into canon.
+
 ## What the Book Holds Together
 
 The Book connects several questions:
@@ -93,6 +101,20 @@ Meanwhile, the actual implementation shows what has been created and how it work
 
 Passing tests confirms the properties checked under the test conditions. A separate question remains: whether the checks themselves correspond to the purpose for which the product was created. In our hypothetical example, the speed of obtaining an answer can be measured accurately and still fail to adequately characterize the learner’s independence.
 
+### A Universal General Algorithm and General Solutions · Supplement Dated November 19, 2026
+
+Work guided by the Book can use a universal general algorithm for moving from intent to a verifiable result. It organizes the recovery of purpose and context, examination of mandatory grounds, requirements and constraints, selection of a permitted method, execution, evaluation of the outcome, and revision on justified grounds. Universality here means that a common method can be applied across domains, with methods and criteria made specific to the task.
+
+The common method permits software-based, organizational, human, or mixed implementation. Existing algorithms, procedures, models, modules, and platforms can be reused and combined, with data, rules, and configuration making them specific to the task. The chosen solution is evaluated for preservation of intent, mandatory properties, conditions of applicability, and full cost. The universality of the common method does not imply that every problem is solvable or that every existing implementation is equally suitable.
+
+### Outside Computing and in Existing Projects · Supplement Dated November 19, 2026
+
+The Book can be applied to tasks outside a computing environment: organizing in-person learning, renovating a room, carrying out production work, holding an event, or coordinating people. The outcome may be an acquired skill, a usable room, completed work, or an interaction that actually takes place. In such an application, the Book may exist on paper and people may carry out the general algorithm. A computer, application, or artificial agent is not a necessary condition for this use.
+
+Existing applications include the assistants Ken, Leo, Forge and Ricardo, the NeuroTeacher project, the SalesLab documentary case and work with domain Worlds. The November 19 snapshot inventories 23 Worlds and checks 16 installed project-Book routes. These examples show specific forms of application; a running process, an adopted document and a useful domain outcome require different evidence. This snapshot also includes Codex in the current session, preparing the publication using the Book. The author also mentions Alexander’s agents: first and foremost Ava, as well as Mark, Max and Victor.
+
+[Observed applications and their limits](BOOK.md#applications-2026-11-19).
+
 ## Working Together on Intent
 
 The Book provides a shared foundation for understanding the whole. At the start of the work, the intent may be incomplete, records may be scattered, and significant constraints may not yet have been agreed upon. Participants connect materials, identify gaps, and develop options. It is important to distinguish the author’s initial propositions, other participants’ proposals, and decisions that have already been adopted.
@@ -111,6 +133,18 @@ The User's Book may support subsequent project Books. A specific project draws o
 
 The knowledge base makes it possible to recheck an interpretation against original evidence and seek information that contradicts it. Its size alone does not guarantee correct understanding. An earlier decision may no longer apply, a summary may lose a condition, and several records may repeat the same error. Selected materials are therefore checked for relevance, currency, and permitted use. The expected benefit is less loss of meaning and less repeated explanation; the actual effect must be established through the results of the work.
 
+## How the Technology Itself Develops · Supplement Dated November 19, 2026
+
+The Book also applies to its own development. A proposed change to its concepts, rules, or evaluation methods is examined through the same essential questions: which problem it addresses, which grounds support its adoption, and what it changes in the outcome of the whole. Practice can produce a new principle, while applying that principle can reveal an error within it. Self-application makes this feedback part of the work.
+
+A registry of tasks actually being addressed helps identify necessary improvements through observed work, recurring difficulties, and evidence of outcomes. Each proposal is assessed against the actual need, suitable alternatives, the consequences of error, and costs along the entire path to the result. Frequency does not displace a rare task with serious consequences. A recorded proposal or agreement with it does not establish the benefit of the change.
+
+A developed solution can be established as repeatable execution. If a small decision area can be described through available features, dependencies, and rules, an ordinary algorithm may be sufficient to execute it repeatedly without an LLM call. Stabilization requires preserving the conditions of applicability and a way to detect when they change, at which point the established solution becomes a subject of investigation again.
+
+When accumulated errors affect the system structure, recovery may require rebuilding the affected area. The ReBook direction preserves essential intent, decisions still in force, necessary state, and experience; it also checks the recovery of the control mechanisms themselves. Matching files or a familiar response does not establish continuity if an essential condition has been lost.
+
+Adoption into the canon, public presentation, application, and an observed effect are distinct events. Their connections must be reconstructed from specific grounds. The Book remains a developing foundation: explicit authorized revision allows its content to change while retaining responsibility for affected decisions.
+
 ## How to Start with a Small Task
 
 For an initial application, one can choose a project where expectations and results are already diverging. State the intent, define the essential concepts, identify the grounds, and reconstruct the reasons behind several important decisions. Then trace their connections to the requirements and the resulting outcome.
@@ -126,3 +160,14 @@ Supplement dated November 2, 2026. The original edition is dated November 1, 202
 
 
 Correction dated November 3, 2026: the Book as the system's root SoT; derived documents and checking their grounds.
+
+
+Correction dated November 4, 2026: canonical foundation, primary contract, and distinctions between layers.
+
+
+Clarification dated November 5, 2026: heterogeneous layers and the structures within them.
+
+
+## The Operating System and Checkable Cases
+
+The Unified System Book organizes common grounds, project applications and change review. The NeuroTeacher case traces objections to an initial version, revision and transfer of adopted text; SalesLab checks reconfirm preservation of ten files in an accepted documentary foundation. These are bounded application findings. See the [cases and limitations](EVIDENCE.md) and [teaching demonstration](DEMO.md).

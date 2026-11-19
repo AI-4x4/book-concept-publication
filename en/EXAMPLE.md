@@ -22,6 +22,16 @@ The team adds a button that reveals the answer and measures the time taken to ob
 
 The Book sets the goal of solving new tasks independently. A derived specification may require a learner's own attempt before a graduated hint; architecture and tests develop how that requirement is implemented and checked. If the specification instead requires only an instant complete answer, a passing speed test does not establish achievement of the goal. The origin of the requirement must be checked as well as its execution. If the goal itself proves inappropriate for the intended audience, its revision must be explicitly adopted and reflected in the affected derived materials. This is an instructional illustration, not a trial result.
 
+## Example of Differences Between Layers
+
+In the example below, the administrator is responsible for implementing and correcting the chosen reminder method, the teacher checks that the learning outcome is preserved, and the workshop owner decides on changes to the goal and commitments. Responsibility for recovery is established before a change; authority to choose a method does not automatically transfer that responsibility.
+
+In this instructional example, the primary contract requires that a participant receive the booking terms before a place is confirmed; an executor may not unilaterally change commitments to that participant. The workshop's canon preserves the goal of independently solving new tasks. The working plan may be assigned to an administrator, and evaluation of the learner's experience to a teacher; those roles do not authorize cancelling commitments in the primary contract or changing the goal.
+
+The administrator may choose a different reminder method within delegated limits if the booking terms and required outcome are preserved. That authority does not permit removing place confirmation merely to reduce message count. An unsuccessful learner experience may call for revising the goal, but initially remains an observation and a proposal. Authorized adoption of a new goal requires reviewing dependent requirements, checking consequences, and preserving existing commitments. This illustrates the rules rather than reporting a trial result.
+
+A single working layer may contain a booking structure: an application, schedule, place confirmation, and reminder, linked by data transfers and transition conditions. Reminder wording may change more often than the schedule; a schedule change requires checking places already confirmed. These parts belong to one layer but differ in mutability, consequences of change, and responsibility. The structure also connects to the primary contract through the commitment to provide booking terms to the participant. This is an instructional illustration of layer heterogeneity, not a mandatory scheme for every project.
+
 ## Questions to clarify
 
 - Who is the product for, and which problems should it address?
