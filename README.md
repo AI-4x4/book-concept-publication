@@ -9,9 +9,9 @@
 - **Проверить детали:** [свидетельства](ru/EVIDENCE.html) · [открытая демонстрация](ru/DEMO.html) · [карта случаев](evidence/cases.json).
 - **Полное справочное изложение:** [русский](ru/BOOK.html) · [English](en/BOOK.html). English companion: [evidence](en/EVIDENCE.html), [demonstration](en/DEMO.html).
 
-Текущий комплект от 19 ноября 2026 года — редакционный кандидат для авторского просмотра. Случаи применения, учебные примеры и исследовательские вопросы обозначены отдельно.
+Публичная рабочая редакция от 19 ноября 2026 года. Для обсуждения и критики. Независимое рецензирование не проводилось. Случаи применения, учебные примеры и исследовательские вопросы обозначены отдельно.
 
-The November 19, 2026 package is an editorial candidate for author review. Application cases, teaching examples and research questions are distinguished.
+Public working edition dated November 19, 2026, for discussion and critique. No independent peer review has been conducted. Application cases, teaching examples and research questions are distinguished.
 
 
 Книга — способ сохранять и развивать замысел при передаче, принятии решений и воплощении. Полная редакция объясняет устройство подхода, показывает применение на трёх развёрнутых примерах и рассматривает проверку, пересмотр и накопление ошибок.

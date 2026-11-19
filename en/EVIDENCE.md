@@ -1,6 +1,6 @@
 # The Book: Evidence of Application
 
-Albert Toma · snapshot dated November 19, 2026 · editorial candidate for author review
+Albert Toma · snapshot dated November 19, 2026 · public working edition for discussion and critique
 
 This companion describes two real documentary cases and a separate snapshot of selected operating components. It is a source review by the same assistant, not an independent evaluation.
 
@@ -34,4 +34,4 @@ Readers can examine the scope of the inferences and perform the public exercise.
 
 The implementations and documentary cases support bounded claims of practical application of particular Book mechanisms. They do not establish comparative superiority, consistent behavior of all agents or complete system readiness. Unpublished materials are not used as proof of universality or novelty.
 
-AI assistance is disclosed in the main text. Human scientific verification and author approval remain separate stages. © 2026 Albert Toma. All rights reserved. No open license is granted.
+AI assistance is disclosed in the main text. This working edition is published with the author’s authorization. No independent peer review has been conducted. © 2026 Albert Toma. All rights reserved. No open license is granted.
