@@ -1,3 +1,5 @@
+> Edition note: this long-form text retains the November 2026 edition. For the revised common foundation, see [The Book, its subject, and its projections](BOOK-CONCEPT.md), dated 8 December 2026, or the [current Russian full edition](../ru/BOOK.html). Historical wording below is not a synchronized December translation.
+
 # The Book as a Way to Preserve and Develop Intent
 
 Albert Toma

@@ -2,7 +2,21 @@
 
 Альберт Тома · Albert Toma
 
-## Выберите способ знакомства / Choose where to begin
+## Начните с общей основы / Start with the common foundation
+
+**Книга — суть своего предмета, раскрывающаяся через проекции.** Книга Альберта, Книга Кена и Книга Общей Технологии рассматриваются по общему принципу. Записанные редакции могут быть неполными и ошибочными; концепция и её практическая полезность подлежат проверке.
+
+- [Краткая концепция](ru/BOOK-CONCEPT.md) · [English introduction](en/BOOK-CONCEPT.md).
+- [Полная актуальная редакция](ru/BOOK.html) · [PDF](ru/BOOK.pdf) · [Markdown](ru/BOOK.md).
+- [Книга простыми словами](ru/BOOK-FOR-EVERYONE.html) · [PDF](ru/BOOK-FOR-EVERYONE.pdf).
+- [Атлас Проекций — часть Книги](ru/ATLAS-PROJECTIONS.html).
+- [Что изменилось и что проверено](CHANGES-2026-12-08.md).
+
+Исходная публикация — 1 ноября; основная мысль об общих проекциях и Атлас — 6 декабря; пересборка изложения и уточнения — **8 декабря 2026 года**. Английское введение обновлено; остальные английские развёрнутые материалы сохраняют ноябрьскую редакцию. Профессиональная статья PAPER и отдельные прежние дополнения ниже — исторические материалы с собственными датами. Они не являются синхронной редакцией нового текста.
+
+The English introduction reflects the revised foundation. Earlier English long-form documents and the professional paper retain their historical editions. The current complete revised account is in Russian.
+
+## Предыдущие материалы / Earlier materials
 
 - **Понятно и с примерами:** [Книга простыми словами](ru/BOOK-FOR-EVERYONE.html) · [PDF](ru/BOOK-FOR-EVERYONE.pdf).
 - **Концепция, система и реальные случаи:** [основной профессиональный текст](ru/PAPER.html) · [PDF](ru/PAPER.pdf) · [Word](ru/PAPER.docx).
