@@ -9,9 +9,9 @@
 - **Проверить детали:** [свидетельства](ru/EVIDENCE.html) · [открытая демонстрация](ru/DEMO.html) · [карта случаев](evidence/cases.json).
 - **Полное справочное изложение:** [русский](ru/BOOK.html) · [English](en/BOOK.html). English companion: [evidence](en/EVIDENCE.html), [demonstration](en/DEMO.html).
 
-Публичная рабочая редакция от 19 ноября 2026 года. Для обсуждения и критики. Независимое рецензирование не проводилось. Случаи применения, учебные примеры и исследовательские вопросы обозначены отдельно.
+Публичная рабочая редакция: исходная публикация — 1 ноября 2026 года; ноябрьское развитие — 19 ноября; настоящее русское дополнение — 6 декабря 2026 года. Для обсуждения и критики. Независимое рецензирование не проводилось. Случаи применения, учебные примеры и исследовательские вопросы обозначены отдельно.
 
-Public working edition dated November 19, 2026, for discussion and critique. No independent peer review has been conducted. Application cases, teaching examples and research questions are distinguished.
+Public working edition for discussion and critique. Originally published November 1, 2026; the English edition retains the November 19 revision, and the latest Russian supplement is dated December 6, 2026. No independent peer review has been conducted. Application cases, teaching examples and research questions are distinguished.
 
 
 Книга — способ сохранять и развивать замысел при передаче, принятии решений и воплощении. Полная редакция объясняет устройство подхода, показывает применение на трёх развёрнутых примерах и рассматривает проверку, пересмотр и накопление ошибок.
@@ -99,3 +99,13 @@ Applications outside computing are now explicit: human work and outcomes in the 
 Уточнение примеров: отдельно включён Codex текущей сессии; описание Лео дополнено датированными сведениями о составе инструкций. Предположение автора о наибольшей сложности Лео сохранено как оценка. Упомянуты агенты Александра — прежде всего Ава, а также Марк, Макс и Виктор.
 
 Application examples now include Codex in the current session separately; Leo’s description includes dated instruction-composition findings. The author’s view of Leo as the most complex remains an assessment. Alexander’s agents Ava, Mark, Max and Victor are mentioned, with Ava first.
+
+
+## Производные и проекции · 6 декабря 2026 года
+
+- [Дополнение полной концепции](ru/BOOK.html#update-20261208) · [Markdown](ru/BOOK.md#update-20261208) · [PDF](ru/BOOK.pdf).
+- [Книга простыми словами: 24 главы](ru/BOOK-FOR-EVERYONE.html) · [PDF](ru/BOOK-FOR-EVERYONE.pdf).
+- [Атлас Проекций](ru/ATLAS-PROJECTIONS.html).
+- [Состав и границы обновления](CHANGES-2026-12-06.md).
+
+Декабрьское дополнение подготовлено по-русски; English materials retain their published November edition. Прежние материалы и благодарности сохранены. Отсутствие аналогов и универсальная эффективность не утверждаются.
