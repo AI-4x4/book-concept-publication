@@ -10,7 +10,7 @@ The subject, its Book in this sense, a recorded edition, and particular projecti
 
 A projection expresses a particular aspect of shared content in a domain or form. A project's purpose can be expressed in a human decision, requirements, an agent's plan, implementation, and observed results. A person's relationships, choices, work, and actions can disclose different aspects of the same person. The connection to the subject, preserved meaning, scope, and limitations must be examined. Agreement between two retellings of one mistake does not provide independent confirmation.
 
-**An Atlas of Projections is an integral part of its Book.** It connects representations, grounds, dependencies, and gaps. A small Book may need only a linked index; a complex subject may need diagrams and interactive views. The architecture of one technology is not imposed on every personal or project Book.
+**The Book and its Atlas of Projections form a linked construction; neither is contained in the other.** It connects representations, grounds, dependencies, and gaps. A small Book may need only a linked index; a complex subject may need diagrams and interactive views. The architecture of one technology is not imposed on every personal or project Book.
 
 Different Books can share projections, beginning with a shared purpose. In a joint educational workshop, human expectations, an agent's plan, teaching activities, and learners' experience concern a common undertaking. If the stated purpose is independent reasoning while the activities only supply ready-made answers, the representations diverge in substance even when the software works. Shared purpose does not automatically merge memory, personal information, or authority.
 
@@ -29,3 +29,14 @@ In practice, participants recover the subject, essential content, context, and a
 The [current Russian full edition](../ru/BOOK.html) contains the detailed revised account and earlier worked examples. This English introduction reflects the new conceptual foundation. Other English long-form materials retain their explicitly identified November edition; they are not a complete translation of the December revision.
 
 Related primary context: [Douglas Engelbart, *Augmenting Human Intellect*, 1962](https://www.dougengelbart.org/content/view/138/000/). Universal efficacy, artificial consciousness, exhaustive description, and worldwide priority are not established by this publication.
+
+
+## Confirmed corrections dated 9 December 2026
+
+The Book remains the central source of accepted intent and requirements; factual truth and actual behavior require their own evidence. When the concept is considered a Book, its implementation is considered an Atlas of embodiment. Code is an executable subject-specific projection. Projections may come from independently created external descriptions or implementations; their origins and discrepancies remain explicit.
+
+Completeness, redundancy, consistency and agreement with the Book are distinct properties. Redundancy does not replace missing content or guarantee exact fault localization. The author's completeness criterion is recovery of an identical Book; fulfillment of that criterion has not been established. This release introduces no new formal identity criterion, recovery formalism or protocol for coordinating shared projections. Shared interests and goals are examples of common projections without merging participants' memories or authority. The Book, research center and Monitoring are the minimum supporting functions; other structures develop as needed.
+
+## Open hypothesis: engineering life
+
+Engineering life is a provisional term concerning emergence, development and self-maintenance. Working subsystems do not establish life of the whole. Criteria and verification remain for later work. This does not exclude self-modification, development, growing complexity or new structures; concrete effects require their own evidence.
