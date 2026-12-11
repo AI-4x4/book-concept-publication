@@ -2,6 +2,14 @@
 
 Альберт Тома · Albert Toma
 
+## Гипотеза об AGI · 11 декабря 2026 года / AGI hypothesis · 11 December 2026
+
+Рядом с открытой гипотезой об инженерной жизни добавлена отдельная гипотеза о возможном пути к AGI через организацию ИИ на основе Книги и связанных функций. Сформулированы направление проверки и границы утверждения; достижение AGI не заявляется.
+
+[Гипотеза по-русски](ru/BOOK-CONCEPT.html#agi-hypothesis) · [English hypothesis](en/BOOK-CONCEPT.html#agi-hypothesis) · [Состав дополнения / Addition details](CHANGES-2026-12-11.md)
+
+A separate open hypothesis about a possible path to AGI now appears next to engineering life. Evaluation directions and claim boundaries are explicit; this is not a claim that AGI has been achieved.
+
 ## Исправления от 9 декабря 2026 года / Corrections dated 9 December 2026
 
 Уточнены внешнее происхождение проекций, код как исполнительная проекция и различие полноты и избыточности. «Инженерная жизнь» сохранена краткой открытой гипотезой. Новые определения тождества, формализация восстановления и порядок согласования общих проекций в этот выпуск не включены.

@@ -38,3 +38,14 @@ Completeness, redundancy, consistency and agreement with the Book are distinct p
 ## Open hypothesis: engineering life
 
 Engineering life is a provisional term concerning emergence, development and self-maintenance. Working subsystems do not establish life of the whole. Criteria and verification remain for later work. This does not exclude self-modification, development, growing complexity or new structures; concrete effects require their own evidence.
+
+<a id="agi-hypothesis"></a>
+## Open hypothesis: AGI
+
+*Addition dated 11 December 2026.*
+
+The open hypothesis is that organizing AI through the Book, research, execution and Monitoring—with accumulated and checked experience, revision of grounds, and development of its own structures—may provide a basis for artificial general intelligence (AGI) at the level of the system as a whole. The proposed generality concerns the ability to learn new tasks in different domains and transfer acquired knowledge and methods between them, rather than the universality of a single algorithm or language model.
+
+This is a hypothesis about a possible path to AGI, not a claim that AGI has been achieved. Evaluation should separately examine learning new tasks, cross-domain transfer, reliability, autonomy, and the contribution of system organization relative to the underlying models under comparable conditions, resources and human involvement. This publication presents neither specific sufficiency criteria nor results of such an evaluation.
+
+The AGI hypothesis is related to engineering life but is distinct from it: development and self-maintenance alone do not establish general intelligence, while general intelligence does not establish engineering life.
