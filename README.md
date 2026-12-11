@@ -4,9 +4,9 @@
 
 ## Исправления от 9 декабря 2026 года / Corrections dated 9 December 2026
 
-Книга и Атлас описаны как связанные конструкции. Уточнены внешнее происхождение проекций, код как исполнительная проекция и различие полноты и избыточности. «Инженерная жизнь» сохранена краткой открытой гипотезой. Новые определения тождества, формализация восстановления и порядок согласования общих проекций в этот выпуск не включены.
+Уточнены внешнее происхождение проекций, код как исполнительная проекция и различие полноты и избыточности. «Инженерная жизнь» сохранена краткой открытой гипотезой. Новые определения тождества, формализация восстановления и порядок согласования общих проекций в этот выпуск не включены.
 
-[Текущая концепция](ru/BOOK-CONCEPT.html) · [Полная редакция](ru/BOOK.html) · [Атлас](ru/ATLAS-PROJECTIONS.html) · [Состав исправлений](CHANGES-2026-12-09.md)
+[Текущая концепция](ru/BOOK-CONCEPT.html) · [Полная редакция](ru/BOOK.html) · [Состав исправлений](CHANGES-2026-12-09.md)
 
 Confirmed corrections only. New identity definitions, recovery formalism and shared-projection coordination proposals are excluded. Engineering life remains an explicit open hypothesis.
 
@@ -17,10 +17,9 @@ Confirmed corrections only. New identity definitions, recovery formalism and sha
 - [Краткая концепция](ru/BOOK-CONCEPT.md) · [English introduction](en/BOOK-CONCEPT.md).
 - [Полная актуальная редакция](ru/BOOK.html) · [PDF](ru/BOOK.pdf) · [Markdown](ru/BOOK.md).
 - [Книга простыми словами](ru/BOOK-FOR-EVERYONE.html) · [PDF](ru/BOOK-FOR-EVERYONE.pdf).
-- [Атлас Проекций — часть Книги](ru/ATLAS-PROJECTIONS.html).
 - [Что изменилось и что проверено](CHANGES-2026-12-08.md).
 
-Исходная публикация — 1 ноября; основная мысль об общих проекциях и Атлас — 6 декабря; пересборка изложения и уточнения — **8 декабря 2026 года**. Английское введение обновлено; остальные английские развёрнутые материалы сохраняют ноябрьскую редакцию. Профессиональная статья PAPER и отдельные прежние дополнения ниже — исторические материалы с собственными датами. Они не являются синхронной редакцией нового текста.
+Исходная публикация — 1 ноября; основная мысль об общих проекциях — 6 декабря; пересборка изложения и уточнения — **8 декабря 2026 года**. Английское введение обновлено; остальные английские развёрнутые материалы сохраняют ноябрьскую редакцию. Профессиональная статья PAPER и отдельные прежние дополнения ниже — исторические материалы с собственными датами. Они не являются синхронной редакцией нового текста.
 
 The English introduction reflects the revised foundation. Earlier English long-form documents and the professional paper retain their historical editions. The current complete revised account is in Russian.
 
@@ -127,7 +126,6 @@ Application examples now include Codex in the current session separately; Leo’
 
 - [Дополнение полной концепции](ru/BOOK.html#update-20261208) · [Markdown](ru/BOOK.md#update-20261208) · [PDF](ru/BOOK.pdf).
 - [Книга простыми словами: 24 главы](ru/BOOK-FOR-EVERYONE.html) · [PDF](ru/BOOK-FOR-EVERYONE.pdf).
-- [Атлас Проекций](ru/ATLAS-PROJECTIONS.html).
 - [Состав и границы обновления](CHANGES-2026-12-06.md).
 
 Декабрьское дополнение подготовлено по-русски; English materials retain their published November edition. Прежние материалы и благодарности сохранены. Отсутствие аналогов и универсальная эффективность не утверждаются.
