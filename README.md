@@ -2,6 +2,8 @@
 
 Альберт Тома · Albert Toma
 
+**Лицензия / License: [CC BY 4.0](LICENSE)** · [Условия](ru/RIGHTS.md) · [Terms](en/RIGHTS.md)
+
 ## Гипотеза об AGI · 11 декабря 2026 года / AGI hypothesis · 11 December 2026
 
 Рядом с открытой гипотезой об инженерной жизни добавлена отдельная гипотеза о возможном пути к AGI через организацию ИИ на основе Книги и связанных функций. Сформулированы направление проверки и границы утверждения; достижение AGI не заявляется.
@@ -78,9 +80,9 @@ The book covers purpose and essential relationships; idea and technical implemen
 
 Edition dated November 1, 2026.
 
-Концептуальное изложение и учебные примеры не являются доказательством универсальной эффективности. Открытая лицензия этим изданием не предоставляется.
+Концептуальное изложение и учебные примеры не являются доказательством универсальной эффективности. Авторские материалы доступны по CC BY 4.0.
 
-A conceptual account and instructional examples do not establish universal effectiveness. This edition grants no open license.
+A conceptual account and instructional examples do not establish universal effectiveness. Original author-owned materials are available under CC BY 4.0.
 
 
 [Дополнение от 2 ноября 2026 года / Supplement dated November 2, 2026](CHANGES-2026-11-02.md): контекст окружения, Книга компании, границы профилей и уточнённая история / surrounding context, the Company Book, profile limitations, and clarified history.

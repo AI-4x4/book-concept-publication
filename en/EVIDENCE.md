@@ -34,4 +34,4 @@ Readers can examine the scope of the inferences and perform the public exercise.
 
 The implementations and documentary cases support bounded claims of practical application of particular Book mechanisms. They do not establish comparative superiority, consistent behavior of all agents or complete system readiness. Unpublished materials are not used as proof of universality or novelty.
 
-AI assistance is disclosed in the main text. This working edition is published with the author’s authorization. No independent peer review has been conducted. © 2026 Albert Toma. All rights reserved. No open license is granted.
+AI assistance is disclosed in the main text. This working edition is published with the author’s authorization. No independent peer review has been conducted. © 2026 Albert Toma. Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ .

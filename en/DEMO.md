@@ -38,4 +38,4 @@ The exercise distinguishes unnoticed loss, alternative implementation and delibe
 
 Conditions and expected analyses are public and constructed. No model accuracy, independent evaluation or comparison is measured. For an actual application, record conditions before changes, preserve performed decisions and check the real outcome rather than substituting these teaching answers.
 
-© 2026 Albert Toma. All rights reserved. No open license is granted.
+© 2026 Albert Toma. Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ .
