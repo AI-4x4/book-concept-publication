@@ -2,10 +2,6 @@
 
 Альберт Тома · Albert Toma
 
-**[Атлас Проекций →](ru/ATLAS-PROJECTIONS.html)** · исходная дата: **6 декабря 2026 года**.
-
-Для интерактивного просмотра скачайте HTML-файл и откройте его в браузере. GitHub показывает исходный HTML.
-
 ## Гипотеза об AGI · 11 декабря 2026 года / AGI hypothesis · 11 December 2026
 
 Рядом с открытой гипотезой об инженерной жизни добавлена отдельная гипотеза о возможном пути к AGI через организацию ИИ на основе Книги и связанных функций. Сформулированы направление проверки и границы утверждения; достижение AGI не заявляется.
@@ -22,6 +18,15 @@ A separate open hypothesis about a possible path to AGI now appears next to engi
 
 Confirmed corrections only. New identity definitions, recovery formalism and shared-projection coordination proposals are excluded. Engineering life remains an explicit open hypothesis.
 
+## Производные и проекции · 6 декабря 2026 года
+
+- [Атлас Проекций](ru/ATLAS-PROJECTIONS.html) · исходная дата: **6 декабря 2026 года**.
+- [Дополнение полной концепции](ru/BOOK.html#update-20261208) · [Markdown](ru/BOOK.md#update-20261208) · [PDF](ru/BOOK.pdf).
+- [Книга простыми словами: 24 главы](ru/BOOK-FOR-EVERYONE.html) · [PDF](ru/BOOK-FOR-EVERYONE.pdf).
+- [Состав и границы обновления](CHANGES-2026-12-06.md).
+
+Декабрьское дополнение подготовлено по-русски; English materials retain their published November edition. Прежние материалы и благодарности сохранены. Отсутствие аналогов и универсальная эффективность не утверждаются.
+
 ## Начните с общей основы / Start with the common foundation
 
 **Книга — суть своего предмета, раскрывающаяся через проекции.** Книга Альберта, Книга Кена и Книга Общей Технологии рассматриваются по общему принципу. Записанные редакции могут быть неполными и ошибочными; концепция и её практическая полезность подлежат проверке.
@@ -29,7 +34,6 @@ Confirmed corrections only. New identity definitions, recovery formalism and sha
 - [Краткая концепция](ru/BOOK-CONCEPT.md) · [English introduction](en/BOOK-CONCEPT.md).
 - [Полная актуальная редакция](ru/BOOK.html) · [PDF](ru/BOOK.pdf) · [Markdown](ru/BOOK.md).
 - [Книга простыми словами](ru/BOOK-FOR-EVERYONE.html) · [PDF](ru/BOOK-FOR-EVERYONE.pdf).
-- [Атлас Проекций](ru/ATLAS-PROJECTIONS.html) · исходная дата: **6 декабря 2026 года**.
 - [Что изменилось и что проверено](CHANGES-2026-12-08.md).
 
 Исходная публикация — 1 ноября; основная мысль об общих проекциях — 6 декабря; пересборка изложения и уточнения — **8 декабря 2026 года**. Английское введение обновлено; остальные английские развёрнутые материалы сохраняют ноябрьскую редакцию. Профессиональная статья PAPER и отдельные прежние дополнения ниже — исторические материалы с собственными датами. Они не являются синхронной редакцией нового текста.
@@ -133,12 +137,3 @@ Applications outside computing are now explicit: human work and outcomes in the 
 Уточнение примеров: отдельно включён Codex текущей сессии; описание Лео дополнено датированными сведениями о составе инструкций. Предположение автора о наибольшей сложности Лео сохранено как оценка. Упомянуты агенты Александра — прежде всего Ава, а также Марк, Макс и Виктор.
 
 Application examples now include Codex in the current session separately; Leo’s description includes dated instruction-composition findings. The author’s view of Leo as the most complex remains an assessment. Alexander’s agents Ava, Mark, Max and Victor are mentioned, with Ava first.
-
-
-## Производные и проекции · 6 декабря 2026 года
-
-- [Дополнение полной концепции](ru/BOOK.html#update-20261208) · [Markdown](ru/BOOK.md#update-20261208) · [PDF](ru/BOOK.pdf).
-- [Книга простыми словами: 24 главы](ru/BOOK-FOR-EVERYONE.html) · [PDF](ru/BOOK-FOR-EVERYONE.pdf).
-- [Состав и границы обновления](CHANGES-2026-12-06.md).
-
-Декабрьское дополнение подготовлено по-русски; English materials retain their published November edition. Прежние материалы и благодарности сохранены. Отсутствие аналогов и универсальная эффективность не утверждаются.
