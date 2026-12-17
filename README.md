@@ -50,6 +50,16 @@ Public working edition for discussion and critique. Originally published Novembe
 
 The Book is an approach to preserving and developing intent through communication, decisions, and implementation. The full edition explains the approach, develops three worked examples, and examines evaluation, revision, and error accumulation.
 
+## Компактное применение / Compact implementation · 17 December 2026
+
+- [Минимальное применение и экономия ресурсов](ru/MINIMAL-IMPLEMENTATION.md).
+- [Minimal implementation and resource use](en/MINIMAL-IMPLEMENTATION.md).
+- [Состав дополнения / Supplement contents](CHANGES-2026-12-17.md).
+
+Как сохранить канон, основания, приёмку, дефектозащиту и Мониторинг без отдельного сервиса для каждой функции; что выполнять кодом и как оценивать экономию контекста. Измеренное ускорение не заявлено.
+
+How to preserve canon, grounds, acceptance, error prevention, and monitoring without a separate service for each function; what ordinary code can do and how to evaluate context savings. No measured speedup is claimed.
+
 ## Полная редакция / Full edition
 
 - [Читать по-русски](ru/BOOK.md) · [Read in English](en/BOOK.md)
