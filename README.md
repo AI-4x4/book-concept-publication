@@ -41,7 +41,7 @@ Confirmed corrections only. New identity definitions, recovery formalism and sha
 
 ## Начните с общей основы / Start with the common foundation
 
-**Книга — суть своего предмета, раскрывающаяся через проекции.** Книга Альберта, Книга Кена и Книга Общей Технологии рассматриваются по общему принципу. Записанные редакции могут быть неполными и ошибочными; концепция и её практическая полезность подлежат проверке.
+**Книга — связная, развивающаяся модель сути своего предмета. Она раскрывается через проекции.** Книга Альберта, Книга Кена и Книга Общей Технологии рассматриваются по общему принципу. Записанные редакции могут быть неполными и ошибочными; концепция и её практическая полезность подлежат проверке.
 
 - [Краткая концепция](ru/BOOK-CONCEPT.md) · [English introduction](en/BOOK-CONCEPT.md).
 - [Полная актуальная редакция](ru/BOOK.html) · [PDF](ru/BOOK.pdf) · [Markdown](ru/BOOK.md).
@@ -77,6 +77,10 @@ The Book is an approach to preserving and developing intent through communicatio
 Как сохранить канон, основания, приёмку, дефектозащиту и Мониторинг без отдельного сервиса для каждой функции; что выполнять кодом и как оценивать экономию контекста. Измеренное ускорение не заявлено.
 
 How to preserve canon, grounds, acceptance, error prevention, and monitoring without a separate service for each function; what ordinary code can do and how to evaluate context savings. No measured speedup is claimed.
+
+## Исполняемая проекция / Executable projection · 19 December 2026
+
+[Полная редакция: применение в разработке](ru/BOOK.html#executable-projections) · [Атлас проекций](ru/ATLAS-PROJECTIONS.html#executable-projections) · [Состав обновления / Update notes](CHANGES-2026-12-19.md).
 
 ## Полная редакция / Full edition
 
