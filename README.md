@@ -59,9 +59,9 @@ The English introduction reflects the revised foundation. Earlier English long-f
 - **Проверить детали:** [свидетельства](ru/EVIDENCE.html) · [открытая демонстрация](ru/DEMO.html) · [карта случаев](evidence/cases.json).
 - **Полное справочное изложение:** [русский](ru/BOOK.html) · [English](en/BOOK.html). English companion: [evidence](en/EVIDENCE.html), [demonstration](en/DEMO.html).
 
-Публичная рабочая редакция: исходная публикация — 1 ноября 2026 года; ноябрьское развитие — 19 ноября; настоящее русское дополнение — 6 декабря 2026 года. Для обсуждения и критики. Независимое рецензирование не проводилось. Случаи применения, учебные примеры и исследовательские вопросы обозначены отдельно.
+Публичная рабочая редакция: исходная публикация — 1 ноября 2026 года; настоящее русское дополнение — 6 декабря 2026 года. Для обсуждения и критики. Независимое рецензирование не проводилось. Случаи применения, учебные примеры и исследовательские вопросы обозначены отдельно.
 
-Public working edition for discussion and critique. Originally published November 1, 2026; the English edition retains the November 19 revision, and the latest Russian supplement is dated December 6, 2026. No independent peer review has been conducted. Application cases, teaching examples and research questions are distinguished.
+Public working edition for discussion and critique. Originally published November 1, 2026; the Russian supplement covered in this section is dated December 6, 2026. No independent peer review has been conducted. Application cases, teaching examples and research questions are distinguished.
 
 
 Книга — способ сохранять и развивать замысел при передаче, принятии решений и воплощении. Полная редакция объясняет устройство подхода, показывает применение на трёх развёрнутых примерах и рассматривает проверку, пересмотр и накопление ошибок.
@@ -145,7 +145,7 @@ Hello World as a development of the Book concept; system optimization; the human
 The reader edition is in Russian. The full and short concepts, examples, and outline are available in Russian and English. The original edition remains dated November 1, 2026.
 
 
-## Развитие самой технологии / Development of the Technology Itself · 19 November 2026
+## Развитие самой технологии / Development of the Technology Itself
 
 [Состав дополнения / Supplement contents](CHANGES-2026-11-19.md). Выбор доработок по реестру фактически решаемых задач, самоприменение, стабилизация и преемственность при ReBook включены в краткую, полную и читательскую редакции с разной подробностью. / Improvement selection based on a registry of tasks actually being addressed, self-application, stabilization, and continuity in the ReBook direction are included at different levels of detail in the brief, full, and reader editions.
 

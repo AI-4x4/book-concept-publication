@@ -1,6 +1,6 @@
 # Checking Intent: An Open Teaching Demonstration
 
-Albert Toma · November 19, 2026 · constructed exercise, not an experimental report
+Albert Toma · constructed exercise, not an experimental report
 
 ## Initial Book
 

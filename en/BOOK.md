@@ -6,7 +6,7 @@ Albert Toma
 
 Edition dated November 1, 2026
 
-Supplement dated November 19, 2026: development of the technology itself and clarification of historical milestones.
+Supplement on the development of the technology itself and clarification of historical milestones.
 
 ## Contents
 
@@ -171,7 +171,7 @@ The Book is the system's root SoT; the specification and other project documents
 
 The idea answers the questions “what should result, for whom, and why.” The technical part describes the chosen means of implementation, its constraints, and the actual state of implementation. The connections between them are preserved: a decision must be justified by the intent, while observed constraints may require an explicit revision of the idea. A change in the implementation method does not in itself change the intent. “Wherever possible” preserves the necessary interaction between the parts and does not prescribe a rigid format or a complete separation of all information.
 
-### A Universal General Algorithm and Other General Solutions · Supplement Dated November 19, 2026
+### A Universal General Algorithm and Other General Solutions
 
 Work guided by the Book can use a universal general algorithm for moving from intent to a verifiable result. It organizes the recovery of purpose and context, examination of mandatory grounds, requirements and constraints, selection of a permitted method, execution, evaluation of the outcome, and revision on justified grounds. Universality here means that a common method can be applied across domains, with methods and criteria made specific to the task.
 
@@ -183,7 +183,7 @@ The choice includes retaining a suitable implementation, configuring an existing
 
 A universal algorithm provides a general way to organize problem-solving; a particular application requires sufficient knowledge, available actions, and domain-specific evaluation. If a chosen method does not cover an essential requirement, a suitable combination of methods must be sought or the unresolved question retained explicitly. This supplement does not claim an algorithm guaranteed to solve every problem or declare a new software mechanism implemented.
 
-### Tasks Outside a Computing Environment · Supplement Dated November 19, 2026
+### Tasks Outside a Computing Environment
 
 The Book can be applied to tasks outside a computing environment: organizing in-person learning, renovating a room, carrying out production work, holding an event, or coordinating people. The outcome may be an acquired skill, a usable room, completed work, or an interaction that actually takes place. In such an application, the Book may exist on paper and people may carry out the general algorithm. A computer, application, or artificial agent is not a necessary condition for this use.
 
@@ -420,7 +420,7 @@ This brief authorial retrospective describes the development of the formulations
 The Book developed from a practical need to preserve the whole as details accumulated. Both the project and the Book itself became subjects of review. The history explains the author's path; demonstrating usefulness requires observations in specific tasks, comparison with alternatives, and accounting for costs.
 
 
-### Historical Supplement · November 19, 2026
+### Historical Supplement
 
 Preserved August extracts distinguish a proposal for a functional and semantic audit of changes to the Book itself on August 14 from the executor’s declared review under the Book’s own rules on August 15. On September 11, the author explicitly recognized that the work was writing the Book of the technology itself and that this work was recursive. These are distinct milestones in self-application that was already developing; none is presented as its established absolute beginning.
 
@@ -456,7 +456,7 @@ Before a significant revision, recover the reason for the change, compare suitab
 
 Describing the Book within the Book is self-application. It does not create a circular proof of truth: a coherent new version may preserve a shared error. Evidence must distinguish a useful correction from improvement only in an internal measure.
 
-### Development of the Technology Itself · Supplement Dated November 19, 2026
+### Development of the Technology Itself
 
 The Book also applies to its own development. A proposed change to its concepts, rules, or evaluation methods is examined through the same essential questions: which problem it addresses, which grounds support its adoption, and what it changes in the outcome of the whole. Practice can produce a new principle, while applying that principle can reveal an error within it. Self-application makes this feedback part of the work.
 
