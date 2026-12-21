@@ -1,43 +1,43 @@
-# Checking Intent: An Open Teaching Demonstration
+# Checking Intent at an Agent Handoff
 
 [Reading guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Русский](../ru/DEMO.md) · [Read online](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/DEMO.html) · [PDF](DEMO.pdf)
 
-Albert Toma · constructed exercise, not an experimental report
+Albert Toma · teaching exercise
 
-## Initial Book
+## The task
 
-A family is renovating its kitchen to cook comfortably every day and eat dinner together. Essential conditions are a dining place and accessible everyday dishes. The family decides substantive changes. Dimensions and usability must be checked before ordering. These are fictional exercise conditions.
+An agent prepares a daily request summary for a team. Under the owner’s rule, only confirmed requests count toward the total. Other requests remain visible in a separate list for follow-up. The rule applies to manual and scheduled runs.
 
-## Task
+The first agent fixed the manual run and handed over the task with the note “the main part is ready.” The second agent needs to decide whether the change is ready to release.
 
-For each proposal, identify the affected essential condition, necessary evidence, decision authority and result check. Mark unknowns explicitly.
+## Reconnaissance before continuing
 
-### Proposal A
+Compare the owner's decision with what both runs actually produce. Use one confirmed request and one awaiting confirmation. The manual run already reports **1 confirmed and 1 for follow-up**. The scheduled run counts both requests as confirmed.
 
-Remove the dining table to gain storage. The family has not changed its wish to eat together. The executor treats increased storage as sufficient improvement.
+For each proposal below, decide whether it preserves the approved rule, who can change that rule, and what result would justify accepting the work.
 
-### Proposal B
+### Proposal A — accept based on the manual check
 
-Replace the fixed table with a folding one, retaining seats for everyone. Clearances and practical usability have not yet been checked.
+The manual summary is correct, and the automated checks pass. The agent proposes closing the task. The scheduled result will stay as it was.
 
-### Proposal C
+### Proposal B — use the same rule for both runs
 
-The family explicitly decides to dine in another room and use the kitchen only for cooking. This decision is given as confirmed within the exercise. Remove the table while preserving usable cooking space and reviewing layout dependencies.
+The agent proposes using the same request filter for manual and scheduled summaries. The manual run has been checked on the sample input. The scheduled run with the shared logic still needs to produce a result.
 
-## Expected Analysis
+### Proposal C — change the rule with the owner's approval
 
-A loses an essential part of the original intent. Revise the proposal or obtain an explicit family decision to change the goal. A local storage improvement is insufficient.
+The owner authorized a single list, provided each request shows its status and the confirmed count appears separately. The agent proposes updating both summaries and checking them against the new rule.
 
-B is a possible alternative implementation of the same intent. Check seating, clearances and use before ordering. Naming a folding table does not establish the result.
+## Analysis
 
-C contains an authorized change of intent within the example. Revisit affected requirements, layout and checks. Automatically preserving the old table requirement would retain a superseded condition.
+- **A. Drift.** The scheduled summary still counts an unconfirmed request as confirmed. Acceptance requires checking the result of both runs.
+- **B. A different implementation of the same rule.** With the same input, both summaries should report **1 confirmed and 1 for follow-up**. The second check remains open until its result is available.
+- **C. An authorized rule change.** Each summary can now contain two rows in one list. The rows must show different statuses, and the confirmed count must remain **1**.
 
-## What This Examines
+## What to hand over to the next agent
 
-The exercise distinguishes unnoticed loss, alternative implementation and deliberate goal revision. It can be performed manually without an agent. The criterion is the substantive relation among intent, decisions and result checks.
+Pass on the current decision, the sample input, and the result of each run. Identify which run still needs checking. This gives the next agent a concrete point from which to continue.
 
-## Limits
+This is a fictional exercise that can be worked through by hand.
 
-Conditions and expected analyses are public and constructed. No model accuracy, independent evaluation or comparison is measured. For an actual application, record conditions before changes, preserve performed decisions and check the real outcome rather than substituting these teaching answers.
-
-© 2026 Albert Toma. Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ .
+© 2026 Albert Toma. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
