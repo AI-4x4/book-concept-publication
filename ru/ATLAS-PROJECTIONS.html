@@ -159,15 +159,14 @@ document.getElementById(&#x27;reset&#x27;).addEventListener(&#x27;click&#x27;,()
 compact.addEventListener(&#x27;change&#x27;,()=&gt;{if(mode===&#x27;structures&#x27;&amp;&amp;!compact.matches)mode=&#x27;all&#x27;;if(selected&amp;&amp;!visibleGroups().includes(byId.get(selected).group))clearSelection();updateButtons();draw()});
 updateButtons();draw();
 
-let lastHeight;
 function reportHeight(){
   const height=Math.ceil(document.body.getBoundingClientRect().height);
-  if(height===lastHeight)return;
-  lastHeight=height;
   parent.postMessage({type:&#x27;book-atlas-graph-height&#x27;,height},&#x27;*&#x27;);
 }
+window.addEventListener(&#x27;message&#x27;,event=&gt;{
+  if(event.source===parent&amp;&amp;event.data===&#x27;book-atlas-graph-measure&#x27;)reportHeight();
+});
 new ResizeObserver(reportHeight).observe(document.body);
-reportHeight();
 })();
 &lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></section>
 <nav aria-label="Разделы атласа" class="toc"><a href="#reader-entry">Понятный вход</a><a href="#architecture">Устройство</a><a href="#user-views">Пользовательские виды</a><a href="#catalog">Функции</a><a href="#roles">Роли</a><a href="#processes">Границы</a><a href="#extraction">Материал</a></nav>
@@ -187,6 +186,8 @@ window.addEventListener('message',event=>{
   if(!Number.isInteger(height)||height<200||height>2400)return;
   workGraph.style.height=(height+workGraph.offsetHeight-workGraph.clientHeight)+'px';
 });
+// HTML Preview can run this script after the frame has already reported its size.
+workGraph.contentWindow?.postMessage('book-atlas-graph-measure','*');
 const panels=[...document.querySelectorAll('.projection-panel')];
 const links=[...document.querySelectorAll('[data-layer-link]')];
 function selectMap(id){panels.forEach(p=>p.hidden=p.id!==id);links.forEach(a=>{if(a.dataset.layerLink===id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});}
