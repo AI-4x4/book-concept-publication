@@ -1,9 +1,30 @@
-﻿:root {
+:root {
+  color-scheme: light;
+  --reading-bg: #fafbf8;
+  --reading-paper: #fff;
   --reading-ink: #203331;
   --reading-muted: #485e58;
   --reading-link: #126458;
   --reading-line: #cbd9d4;
-  --reading-surface: #f6f9f6;
+  --reading-surface: #edf3ef;
+  --reading-highlight: #75521c;
+  --reading-button: #126458;
+  --reading-button-text: #fff;
+}
+@media screen {
+  :root[data-reading-theme="dark"] {
+    color-scheme: dark;
+    --reading-bg: #10151d;
+    --reading-paper: #171f2b;
+    --reading-ink: #edf1f6;
+    --reading-muted: #b3c0cf;
+    --reading-link: #a6dcda;
+    --reading-line: #3a4b5d;
+    --reading-surface: #1b2837;
+    --reading-highlight: #ebce8d;
+    --reading-button: #a6dcda;
+    --reading-button-text: #132c32;
+  }
 }
 .book-navigation, .book-context, .book-end-links {
   color: var(--reading-ink);
@@ -35,6 +56,32 @@
 }
 .book-navigation .book-language { margin-inline-start: auto; }
 .book-navigation nav a { margin: 0; padding: 5px 0; }
+.book-theme {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--reading-line);
+  border-radius: 6px;
+  background: var(--reading-paper);
+}
+.book-theme button {
+  padding: 4px 7px;
+  color: var(--reading-muted);
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  font: 600 13px/1.5 Inter, system-ui, sans-serif;
+  cursor: pointer;
+}
+.book-theme button[aria-pressed="true"] {
+  background: var(--reading-button);
+  color: var(--reading-button-text);
+}
+.book-theme button:focus-visible {
+  outline: 2px solid var(--reading-link);
+  outline-offset: 2px;
+}
 .book-language [aria-current] { color: var(--reading-muted); font-weight: 650; }
 .book-navigation a, .book-context a, .book-end-links a, .reading-home a {
   color: var(--reading-link);
@@ -52,7 +99,7 @@
   border-inline-start: 3px solid var(--reading-link);
 }
 .book-context strong { color: var(--reading-ink); }
-.book-context p { margin: 4px 0 0; }
+.book-context p { margin: 4px 0 0; color: var(--reading-muted); }
 .book-context .book-formats { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 7px; }
 .book-end-links {
   display: flex;
@@ -64,7 +111,7 @@
 }
 .reading-home {
   margin: 0;
-  background: #fafbf8;
+  background: var(--reading-bg);
   color: var(--reading-ink);
   font: 17px/1.58 Inter, system-ui, sans-serif;
 }
@@ -83,8 +130,8 @@
 .reading-home .reading-primary {
   padding: 9px 15px;
   border-radius: 4px;
-  background: var(--reading-link);
-  color: white;
+  background: var(--reading-button);
+  color: var(--reading-button-text);
   font-weight: 650;
   text-decoration: none;
 }
@@ -92,7 +139,7 @@
 .reading-section h2 { font-size: clamp(23px, 4vw, 30px); line-height: 1.12; margin: 0 0 16px; }
 .reading-section h3 { font-size: 19px; line-height: 1.25; margin: 0 0 6px; }
 .reading-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 13px; }
-.reading-card { background: white; border: 1px solid var(--reading-line); border-radius: 6px; padding: 15px; }
+.reading-card { background: var(--reading-paper); border: 1px solid var(--reading-line); border-radius: 6px; padding: 15px; }
 .reading-card p { margin: 4px 0 10px; }
 .reading-card p:last-child { margin-bottom: 0; }
 .reading-card .reading-links { display: flex; flex-wrap: wrap; gap: 4px 15px; font-size: 15px; }
