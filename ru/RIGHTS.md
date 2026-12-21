@@ -1,5 +1,7 @@
 # Условия использования
 
+[Путеводитель](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/index.html) · [English](../en/RIGHTS.md)
+
 © 2026 Альберт Тома.
 
 Оригинальные авторские материалы этого репозитория распространяются по лицензии **Creative Commons Attribution 4.0 International (CC BY 4.0)**: https://creativecommons.org/licenses/by/4.0/ . Полный текст лицензии: [LICENSE](../LICENSE).

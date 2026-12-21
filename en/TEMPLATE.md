@@ -1,5 +1,7 @@
 # A Small Book: Fillable Outline
 
+[Reading guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Русский](../ru/TEMPLATE.md)
+
 Albert Toma · Supplement to the full edition
 
 Fill only what the current task needs. An unanswered question remains open; a sample answer does not become a fact.

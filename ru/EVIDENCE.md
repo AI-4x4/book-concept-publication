@@ -1,5 +1,7 @@
 # Книга: свидетельства применения
 
+[Путеводитель](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/index.html) · [English](../en/EVIDENCE.md) · [Читать в браузере](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/EVIDENCE.html) · [PDF](EVIDENCE.pdf)
+
 Альберт Тома · срез от 19 ноября 2026 года · публичная рабочая редакция для обсуждения и критики
 
 Этот материал сопровождает основной текст. Он описывает два реальных документальных случая и отдельно — наблюдавшееся состояние выбранных работающих контуров. Подготовка является разбором источников тем же помощником; независимая экспертиза результатов не заявляется.

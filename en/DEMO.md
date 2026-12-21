@@ -1,5 +1,7 @@
 # Checking Intent: An Open Teaching Demonstration
 
+[Reading guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Русский](../ru/DEMO.md) · [Read online](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/DEMO.html) · [PDF](DEMO.pdf)
+
 Albert Toma · constructed exercise, not an experimental report
 
 ## Initial Book

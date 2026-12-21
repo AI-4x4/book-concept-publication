@@ -1,5 +1,7 @@
 # Книга: суть, проекции и развитие целого
 
+[Путеводитель](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/index.html) · [English](../en/BOOK.md) · [Читать в браузере](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/BOOK.html) · [PDF](BOOK.pdf)
+
 Альберт Тома
 
 Исходная редакция — 1 ноября 2026 года. Авторская мысль об общих проекциях — 6 декабря. Пересборка изложения и уточнения — 8 декабря 2026 года; согласованные исправления — 9 декабря 2026 года.

@@ -1,5 +1,7 @@
 # Карта возможностей и открытых проверок
 
+[Путеводитель](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/index.html) · [English guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Читать в браузере](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/CAPABILITIES.html)
+
 Альберт Тома · Albert Toma · 14 декабря 2026
 
 Книга — связная, развивающаяся модель сути своего предмета. Существенные свойства и связи предмета, сама модель, её записанная редакция и проекции различаются. Книга и Атлас — связанные конструкции.

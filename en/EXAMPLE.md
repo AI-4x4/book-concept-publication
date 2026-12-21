@@ -1,5 +1,7 @@
 # Worked example: a quick answer or independent understanding
 
+[Reading guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Русский](../ru/EXAMPLE.md)
+
 Albert Toma · Supplement to the basic Book concept
 
 This is a hypothetical example, not a product trial report.

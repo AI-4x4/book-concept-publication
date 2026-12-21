@@ -1,5 +1,7 @@
 # Книга простыми словами
 
+[Путеводитель](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/index.html) · [English guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Читать в браузере](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/BOOK-FOR-EVERYONE.html) · [PDF](BOOK-FOR-EVERYONE.pdf)
+
 Альберт Тома
 
 Исходная редакция — 1 ноября; авторская мысль — 6 декабря; пересборка изложения и уточнения — 8 декабря 2026 года; согласованные исправления — 9 декабря 2026 года. Ноябрьские учебные главы и их исторический статус сохранены.

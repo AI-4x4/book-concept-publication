@@ -1,5 +1,7 @@
 # Развитие Книги: критерии, структуры, переходы и общение
 
+[Путеводитель](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/index.html) · [English](../en/SUPPLEMENT-2026-11-04.md) · [Читать в браузере](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/SUPPLEMENT-2026-11-04.html) · [PDF](SUPPLEMENT-2026-11-04.pdf)
+
 Альберт Тома
 
 Дополнение от 4 ноября 2026 года к редакции от 1 ноября 2026 года.

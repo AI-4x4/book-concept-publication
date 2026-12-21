@@ -2,6 +2,8 @@
 
 # The Book as a Way to Preserve and Develop Intent
 
+[Reading guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Русский](../ru/BOOK.md) · [Read online](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/BOOK.html) · [PDF](BOOK.pdf)
+
 Albert Toma
 
 Edition dated November 1, 2026

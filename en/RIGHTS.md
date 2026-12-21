@@ -1,5 +1,7 @@
 # Terms of use
 
+[Reading guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Русский](../ru/RIGHTS.md)
+
 © 2026 Albert Toma.
 
 The original author-owned materials in this repository are licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**: https://creativecommons.org/licenses/by/4.0/ . Full legal text: [LICENSE](../LICENSE).

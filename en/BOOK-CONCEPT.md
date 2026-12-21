@@ -1,5 +1,7 @@
 # The Book, its subject, and its projections
 
+[Reading guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Русский](../ru/BOOK-CONCEPT.md) · [Read online](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/BOOK-CONCEPT.html)
+
 Albert Toma · Editorial revision: 8 December 2026
 
 The central proposition of this conception is that **a Book is the essence of its subject, unfolding through projections**. Albert's Book concerns Albert; Ken's Book concerns Ken; the Book of the General Technology concerns the technology itself. This is a common principle applied to different subjects. It neither makes a human a special exception nor attributes human consciousness to an artificial system.

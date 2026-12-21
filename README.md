@@ -4,6 +4,18 @@
 
 **Лицензия / License: [CC BY 4.0](LICENSE)** · [Условия](ru/RIGHTS.md) · [Terms](en/RIGHTS.md)
 
+## Начать / Start here
+
+[Путеводитель по Книге](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/index.html) · [English reading guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html)
+
+- **Понять замысел.** [Краткая концепция](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/BOOK-CONCEPT.html) · [English introduction](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/BOOK-CONCEPT.html).
+- **Попробовать на задаче.** [Учебная демонстрация](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/DEMO.html) · [Worked example](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/DEMO.html).
+- **Проверить практику.** [Свидетельства](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/EVIDENCE.html) · [Evidence](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/EVIDENCE.html).
+- **Читать полную редакцию.** [Текущая русская редакция](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/BOOK.html) · [PDF](ru/BOOK.pdf) · [Earlier English full edition](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/BOOK.html) · [English PDF with the December supplement](https://doi.org/10.5281/zenodo.25127077).
+
+<details>
+<summary>История и состав выпусков / Edition history</summary>
+
 ## Карта возможностей · 14 декабря 2026 / Capability map
 
 [Открыть граф](ru/CAPABILITIES.html) · [Текстовая версия](ru/CAPABILITIES.md) · [Состав обновления](CHANGES-2026-12-14.md). Семь открытых материалов: что описано, где источник и что проверить дальше.
@@ -163,3 +175,5 @@ Applications outside computing are now explicit: human work and outcomes in the 
 Уточнение примеров: отдельно включён Codex текущей сессии; описание Лео дополнено датированными сведениями о составе инструкций. Предположение автора о наибольшей сложности Лео сохранено как оценка. Упомянуты агенты Александра — прежде всего Ава, а также Марк, Макс и Виктор.
 
 Application examples now include Codex in the current session separately; Leo’s description includes dated instruction-composition findings. The author’s view of Leo as the most complex remains an assessment. Alexander’s agents Ava, Mark, Max and Victor are mentioned, with Ava first.
+
+</details>

@@ -1,5 +1,7 @@
 # The Book: Evidence of Application
 
+[Reading guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Русский](../ru/EVIDENCE.md) · [Read online](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/EVIDENCE.html) · [PDF](EVIDENCE.pdf)
+
 Albert Toma · snapshot dated November 19, 2026 · public working edition for discussion and critique
 
 This companion describes two real documentary cases and a separate snapshot of selected operating components. It is a source review by the same assistant, not an independent evaluation.

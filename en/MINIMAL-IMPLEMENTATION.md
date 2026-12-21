@@ -1,5 +1,7 @@
 # Minimal implementation and resource use
 
+[Reading guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Русский](../ru/MINIMAL-IMPLEMENTATION.md)
+
 Albert Toma · December 17, 2026
 
 A practical explanation accompanying the public working edition. These are recommendations for organizing work, not a report of a complete general-purpose software system or measured improvement. No independent peer review has been conducted.

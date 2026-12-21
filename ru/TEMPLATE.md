@@ -1,5 +1,7 @@
 # Небольшая Книга: заполняемый образец
 
+[Путеводитель](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/index.html) · [English](../en/TEMPLATE.md)
+
 Альберт Тома · Приложение к полной редакции
 
 Заполняйте только то, что необходимо текущей задаче. Вопрос без ответа остаётся открытым; пример ответа не становится фактом.

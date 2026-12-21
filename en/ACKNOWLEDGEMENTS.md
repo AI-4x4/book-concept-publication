@@ -1,5 +1,7 @@
 # Acknowledgements
 
+[Reading guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Русский](../ru/ACKNOWLEDGEMENTS.md)
+
 Supplement dated November 2, 2026, to the edition dated November 1, 2026. Updated November 6 and December 11, 2026. Restored December 14, 2026.
 
 The author thanks [Alexander Soldatov](https://github.com/SoldatovAlexander) for professional dialogue and critical comments on system architecture, execution control, and verification of results.

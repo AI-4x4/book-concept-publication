@@ -5,7 +5,9 @@
   const preview = location.origin + location.pathname;
   for (const link of document.querySelectorAll("a[data-preview-target]")) {
     const target = new URL(link.dataset.previewTarget, document.baseURI);
-    if (target.pathname.endsWith(".html")) {
+    if (target.hostname !== "raw.githubusercontent.com") {
+      link.href = target.href;
+    } else if (target.pathname.endsWith(".html")) {
       const fragment = target.hash;
       target.hash = "";
       link.href = preview + "?" + target.href + fragment;

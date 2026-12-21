@@ -1,5 +1,7 @@
 # Проверка замысла: открытая учебная демонстрация
 
+[Путеводитель](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/index.html) · [English](../en/DEMO.md) · [Читать в браузере](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/DEMO.html) · [PDF](DEMO.pdf)
+
 Альберт Тома · учебный пример, не отчёт об эксперименте
 
 ## Исходная Книга

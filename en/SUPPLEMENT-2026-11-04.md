@@ -1,5 +1,7 @@
 # Developing the Book: Criteria, Structures, Transitions, and Communication
 
+[Reading guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Русский](../ru/SUPPLEMENT-2026-11-04.md) · [Read online](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/SUPPLEMENT-2026-11-04.html) · [PDF](SUPPLEMENT-2026-11-04.pdf)
+
 Albert Toma
 
 Supplement dated November 4, 2026, to the edition dated November 1, 2026.

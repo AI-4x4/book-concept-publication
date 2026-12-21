@@ -1,5 +1,7 @@
 # Учебный разбор: быстрый ответ или самостоятельное понимание
 
+[Путеводитель](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/index.html) · [English](../en/EXAMPLE.md)
+
 Альберт Тома · Приложение к базовой концепции Книги
 
 Это условный пример, а не отчёт об испытании продукта.

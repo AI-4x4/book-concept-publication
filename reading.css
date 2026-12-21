@@ -1,0 +1,111 @@
+﻿:root {
+  --reading-ink: #203331;
+  --reading-muted: #485e58;
+  --reading-link: #126458;
+  --reading-line: #cbd9d4;
+  --reading-surface: #f6f9f6;
+}
+.book-navigation, .book-context, .book-end-links {
+  color: var(--reading-ink);
+  font: 15px/1.5 Inter, system-ui, sans-serif;
+}
+.book-navigation { border-bottom: 1px solid var(--reading-line); background: var(--reading-surface); }
+.book-navigation-inner {
+  box-sizing: border-box;
+  max-width: 1120px;
+  margin: auto;
+  padding: 11px 22px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+}
+.book-navigation .book-brand { color: var(--reading-ink); font-size: 18px; font-weight: 750; }
+.book-navigation .book-section-links, .book-navigation .book-language {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  background: transparent;
+  border: 0;
+  font: inherit;
+}
+.book-navigation .book-language { margin-inline-start: auto; }
+.book-navigation nav a { margin: 0; padding: 5px 0; }
+.book-language [aria-current] { color: var(--reading-muted); font-weight: 650; }
+.book-navigation a, .book-context a, .book-end-links a, .reading-home a {
+  color: var(--reading-link);
+  text-underline-offset: 0.18em;
+}
+.book-navigation a:focus-visible, .book-context a:focus-visible, .book-end-links a:focus-visible,
+.reading-home a:focus-visible, .reading-home summary:focus-visible {
+  outline: 2px solid var(--reading-link);
+  outline-offset: 4px;
+}
+.book-context {
+  margin: 14px 0 24px;
+  padding: 12px 15px;
+  background: var(--reading-surface);
+  border-inline-start: 3px solid var(--reading-link);
+}
+.book-context strong { color: var(--reading-ink); }
+.book-context p { margin: 4px 0 0; }
+.book-context .book-formats { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 7px; }
+.book-end-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 20px;
+  padding: 16px 22px;
+  border-top: 1px solid var(--reading-line);
+}
+.reading-home {
+  margin: 0;
+  background: #fafbf8;
+  color: var(--reading-ink);
+  font: 17px/1.58 Inter, system-ui, sans-serif;
+}
+.reading-home * { box-sizing: border-box; }
+.reading-shell { max-width: 1120px; margin: auto; padding: 0 24px 32px; }
+.reading-hero { padding: clamp(32px, 7vw, 68px) 0 30px; max-width: 760px; }
+.reading-hero h1 {
+  font: 600 clamp(48px, 10vw, 84px)/0.98 "Instrument Serif", Georgia, serif;
+  letter-spacing: -0.035em;
+  margin: 8px 0 19px;
+}
+.reading-hero .reading-lead { font-size: clamp(19px, 3vw, 24px); margin-bottom: 16px; }
+.reading-byline, .reading-note { color: var(--reading-muted); }
+.reading-byline { font-size: 14px; margin: 0; }
+.reading-actions { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+.reading-home .reading-primary {
+  padding: 9px 15px;
+  border-radius: 4px;
+  background: var(--reading-link);
+  color: white;
+  font-weight: 650;
+  text-decoration: none;
+}
+.reading-section { padding: 25px 0 30px; border-top: 1px solid var(--reading-line); }
+.reading-section h2 { font-size: clamp(23px, 4vw, 30px); line-height: 1.12; margin: 0 0 16px; }
+.reading-section h3 { font-size: 19px; line-height: 1.25; margin: 0 0 6px; }
+.reading-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 13px; }
+.reading-card { background: white; border: 1px solid var(--reading-line); border-radius: 6px; padding: 15px; }
+.reading-card p { margin: 4px 0 10px; }
+.reading-card p:last-child { margin-bottom: 0; }
+.reading-card .reading-links { display: flex; flex-wrap: wrap; gap: 4px 15px; font-size: 15px; }
+.reading-details { border-top: 1px solid var(--reading-line); margin-top: 16px; padding-top: 12px; }
+.reading-details summary { color: var(--reading-link); cursor: pointer; font-weight: 650; }
+.reading-details li { margin: 5px 0; }
+.reading-footer { border-top: 1px solid var(--reading-line); font-size: 15px; padding: 14px 0 0; }
+@media (max-width: 640px) {
+  .book-navigation-inner { gap: 6px 15px; padding: 8px 14px; }
+  .book-navigation .book-section-links { order: 3; flex-basis: 100%; gap: 4px 13px; font-size: 14px; }
+  .reading-shell { padding-inline: 16px; }
+  th, td { overflow-wrap: anywhere; }
+}
+@media print {
+  .book-navigation, .book-end-links, .book-context .book-formats { display: none; }
+}

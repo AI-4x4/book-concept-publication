@@ -1,5 +1,7 @@
 # Книга как целостный подход к сохранению и развитию замысла
 
+[Путеводитель](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/index.html) · [English guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Читать в браузере](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/PAPER.html) · [PDF](PAPER.pdf)
+
 Концепция, действующая система и документальные случаи применения
 
 Albert Toma
