@@ -1,17 +1,17 @@
-> Edition note: this long-form text retains the November 2026 edition. For the revised common foundation, see [The Book, its subject, and its projections](BOOK-CONCEPT.md), dated 8 December 2026, or the [current Russian full edition](../ru/BOOK.html). Historical wording below is not a synchronized December translation.
-
-# The Book as a Way to Preserve and Develop Intent
+# The Book: A Model of Its Subject's Essence
 
 [Reading guide](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/index.html) · [Русский](../ru/BOOK.md) · [Read online](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/BOOK.html) · [PDF](BOOK.pdf)
 
 Albert Toma
 
-Edition dated November 1, 2026
+The original edition dates to 1 November 2026. The author's account of shared projections dates to 6 December. The exposition was reorganized and clarified on 8 December 2026, with agreed corrections on 9 December.
 
-Supplement on the development of the technology itself and clarification of historical milestones.
+The English text follows the current Russian working edition, including the December section on executable projections.
 
 ## Contents
 
+- [Common Foundation: The Book, Its Subject, and Its Projections](#common-foundation)
+- [Executable Projections in Development](#executable-projections)
 - [Abstract](#section-1)
 - [1 The Problem the Book Addresses](#section-2)
 - [2 What Must Be Kept in View](#section-3)
@@ -38,15 +38,116 @@ Supplement on the development of the technology itself and clarification of hist
 <a id="section-1"></a>
 ## Abstract
 
-When intent is passed to other participants, translated into requirements, and implemented, its meaning can gradually change. Individual decisions remain reasonable, documents are consistent, checks pass, yet the resulting whole now serves a different purpose. Such a shift is called drift of the Idea here.
+The Book models the essence of its subject and expresses it through linked projections. The same principle applies to Albert's Book, Ken's Book, and the Book of the General Technology, each with its own subject. A recorded edition makes the content accessible and may convey it incompletely or inaccurately. Books can share projections, beginning with the purpose of joint work.
 
-**The Book is a coherent, evolving representation of intent, its grounds, the decisions made, and significant relationships. Its purpose is to counteract drift of the Idea as intent is communicated, developed, and implemented.**
+The technology is intended to preserve and develop that connection as intent is communicated, revised, and put into practice. The Book, Research Center, Monitoring, Worlds, Transport, and Proposal Register are explained in terms of the role each plays in the whole. The technology also applies to itself.
 
-The Book connects the questions “what is intended,” “why this decision was chosen,” “what it is based on,” “who has the authority to change it,” and “what the outcome was.” Its form may be a short note or a system of linked materials. Checking for contradictions and completeness is a minimum requirement; completeness is defined relative to the intent, task, and stage.
+Definitions, the author's intent, factual claims, and observed results each require their own grounds. The concept is open to examination and revision. Agreement between author and agent and consistency among the documents are insufficient to establish universal effectiveness.
 
-Preserving meaning and establishing the reliability of grounds require different checks. An erroneous idea can be implemented faithfully. A working product can be created that has lost a significant part of the original intent. The result’s correspondence to the intent is therefore considered together with the support for factual claims.
+The common foundation precedes the worked examples. The historical teaching examples retain their status as illustrations after the reorganization.
 
-The report is intended for project authors, managers, and collaborators who need to keep the whole in view amid change. It explains the basic concept and suggests ways to begin applying it. The practical examples in sections 5-7 are hypothetical: their decisions and proposed checks are not presented as test results. Historical episodes are placed in section 11.
+<a id="update-20261208"></a>
+<a id="common-foundation"></a>
+## The Book, Its Subject, and Its Projections
+
+**The Book is a coherent, evolving model of the essence of its subject. It is expressed through projections.** Albert's Book concerns Albert, Ken's Book concerns Ken, and the Book of the General Technology concerns the technology itself. The same principle applies across subjects, with no exceptional treatment for people or presumption that an artificial system has human properties.
+
+Here, “essence” refers to what is essential in a subject and its relationships, the features that connect its different manifestations into a whole. For a project, this includes its intent. A person's goals, project role, and self-image represent only some aspects of that person. Albert's Book models Albert's essence. His own understanding, biography, and profile can express particular aspects of the model. This proposition calls for substantive examination and testing of its applicability. The word “essence” supplies no evidence by itself.
+
+The subject, its Book as a model, the available recorded edition, and particular projections are distinct. A recorded edition may be incomplete, mistaken, or outdated. The existence of a person, a program, or a document does not establish exhaustive knowledge of the corresponding Book. The subject may exist independently of an incomplete description. Recording the Book makes what is essential accessible for understanding, collaboration, verification, and recovery.
+
+### Why One Description Is Insufficient
+
+A subject can be observed in several ways. A project's purpose is expressed in the owner's decision, requirements, design, work, and results. A person manifests different aspects of themselves in relationships, choices, work, and actions. These manifestations differ in their content, how directly they can be observed, and what grounds they offer for our conclusions.
+
+A projection expresses a chosen aspect of shared content in a particular domain or form. An accurate projection requires a clear connection to the subject, an account of the meaning that is preserved, and a defined scope and limits. Two matching retellings of a single error remain dependent on that same error. When projections disagree, investigate whether the observation, the description, the way it was translated into a projection, or the original explanation was at fault.
+
+**The Book and the Atlas of Projections form a linked structure, with neither contained in the other.** Individual Books and Atlases may have nested structures. The Atlas connects the Book's representations, grounds, and dependencies. It helps readers see their shared content and where coverage is missing. A compact Atlas may be a linked index. A complex subject may call for diagrams, tables, and interactive views. The subject determines the form. The number of layers or functions in one technology does not dictate the structure of every person's or project's Book.
+
+### Separate Books and Shared Projections
+
+Books each retain their own subject. The General Technology leaves people free to decide who they want to be. An agent's Book and a person's Book serve their respective subjects. Projections can still be shared. Shared goals and interests are examples. People can share interests with one another or with an agent, independently of any existing project or full agreement about motives. More capable AI can participate in a growing range of work with people. The actual depth of participation has to be established for each system.
+
+For example, a person and an agent prepare an educational workshop together. A shared goal links the person's expectations, the agent's plan, the lesson program, and the learners' experience. The teacher, developer, and learner see different aspects of the work. If the program promises independent reasoning but the activities train learners to accept ready-made answers, the projections diverge in substance. The name of the workshop may match and the software may work while the discrepancy persists.
+
+A common goal leaves each participant's memory, personal information, and authority separate unless explicitly brought together. Common ground is defined within a particular domain. Participants can still disagree on other matters. Similarities between human and AI language alone are insufficient to establish that their underlying organization or consciousness is the same.
+
+### The Book, Implementation, and Verification of Projections
+
+The Book remains the central substantive source of truth. In a project, it retains the accepted intent, essential requirements, constraints, and grounds for decisions. The Book's authority applies to accepted requirements. Factual claims in it require evidence, and observed behavior and accepted requirements are distinct.
+
+Code is an executable, subject-specific projection. Specifications and checks express other aspects. A projection can come from an external description or an independently created implementation. When comparing it with the Book, preserve its provenance and scope and keep any discrepancies visible.
+
+Completeness, redundancy, consistency, and agreement with the Book are separate properties. Completeness concerns preservation of essential content. Redundancy concerns how much that content overlaps across representations. Repeating one part many times still leaves missing parts uncovered. The code alone may preserve only some of the intent.
+
+Deriving projections and reconstructing a Book from them are separate questions. The author's completeness criterion is the ability to recover a complete and identical Book. Whether recovery is possible remains to be established. This edition leaves a formal definition of identity and an algorithm for full recovery open.
+
+Redundant representations can reveal discrepancies and narrow the search for a defect. Establishing its source requires traceable dependencies and evidence that can distinguish among explanations, since several representations can inherit the same error. Consistency alone cannot establish correctness. Redundancy alone cannot guarantee exact localization of every error. A change in the implementation leaves the accepted grounds in force until they are revised.
+
+<a id="executable-projections"></a>
+
+### Executable Projections in Development
+
+Addition dated 19 December 2026.
+
+The Book remains a model. Selected projections can be executed. A navigation graph shows relationships and leads to the sources. A recalculation graph applies a rule to current data. Launching actions is a separate capability. In the example below, the Monitoring graph recalculates which items need rechecking. A development graph can link a version of the grounds for a decision to a requirement, action, and outcome check. When the grounds change, the recalculation identifies the directly affected and dependent actions to review. It distinguishes an unavailable source from a changed one, and records a person's choice of grounds for a trial recalculation separately from an observed change.
+
+In the teaching example, an order refund rule changes. The rule is linked to a check of the refund amount. That check is a prerequisite for accepting the whole scenario. When the version of the rule changes, the graph flags both places. The developer checks the new rule, clarifies the acceptance criterion, and adds a test that distinguishes the old and new calculations. If handling of the fee changed, a nonzero fee distinguishes the results. A zero fee does not. The decision to change the work and the launch of the actions are separate steps.
+
+Monitoring can show whether there is a fresh receipt for a registered step. A missing or expired receipt remains a visible gap. Establishing that the recipient was credited the correct amount requires checking the outcome itself against the applicable version of the rule and recording the observed effect.
+
+You can begin with one rule, one dependency, and one branch that can be tested. The source and saved snapshots retain their separate standing as evidence. The recalculated view can replace a manually copied status once its output is sufficiently verified. The graph covers only registered relationships. Comparing versions alone cannot detect a defect in meaning. The example does not establish that the approach always saves time or detects every error.
+
+See the [Atlas of Projections in Russian](../ru/ATLAS-PROJECTIONS.html#executable-projections) and the [minimal implementation](MINIMAL-IMPLEMENTATION.md).
+
+### Why the Connection Matters
+
+The Book's original practical purpose is to counter the drift of an Idea as it is communicated, developed, and implemented. In a project this means keeping intent connected to decisions and results. The broader account of subjects and projections explains why a requirements list alone is insufficient. Something essential may reside in relationships, context, or unspoken assumptions.
+
+Drift occurs when changes quietly break that connection. Someone asks for a more convenient way to work, and the implementer removes buttons at the cost of losing a needed capability. The file is saved and the tests pass, yet the result falls short of the original intent. Detecting this discrepancy requires tracing the result back to the subject, the grounds, and the essential conditions.
+
+New knowledge and circumstances may justify changing a goal, explanation, or design. Reasoned development makes the transition explicit by recording what changed, why, who has the authority to decide, and which projections are affected. Use the simplest form of oversight that preserves what matters and allows the result to be checked.
+
+### Why Fundamental Structures Are Needed
+
+The Book, Research Center, Monitoring, Worlds, Transport, and Proposal Register form the interconnected structure of the technology. The Book, Research Center, and Monitoring are the minimum supports needed to begin. Other structures appear and develop as needed. The table shows one possible developed arrangement.
+
+| Structure | Role in the whole |
+| --- | --- |
+| Book | Retains essential content, grounds, accepted decisions, and dependencies, and links projections |
+| Research Center | Investigates unknowns, obtains and verifies knowledge, and compares possible explanations and solutions |
+| Monitoring | Observes state, changes, and outcomes, and detects discrepancies, obsolescence, and broken connections |
+| Worlds | Maintain the domain context, participants, applicable Books, and authority |
+| Transport | Connects authorized participants and environments while preserving provenance, addressing, and content |
+| Proposal Register | Keeps proposed changes, grounds, objections, and decisions separate from the accepted foundation |
+
+An observation can prompt research. Research can provide grounds for revising the Book. An accepted change can require updates to dependent projections and implementation. These relationships allow different arrangements of servers, workflow, and agents. The subject and the consequences of error determine the scale of work.
+
+### Testing the Concept Itself
+
+The author is the primary source for the meaning of their intent and their own decisions. Their account establishes what they proposed. Factual claims require appropriate evidence. A decision by the owner or an objection by an agent does not by itself establish a factual claim.
+
+The distinction applies equally to the author, agents, outside studies, and the concept itself. Observations provide grounds for provisional judgments about the subject. Ordinary work can proceed without absolute certainty. Doubt should help discriminate among explanations.
+
+Three questions guide verification. **What do the concepts mean?** Identify which essential properties and relationships are under consideration and what counts as a projection. **Does the explanation fit observations?** Identify observable manifestations and ways to notice incompatibilities. **Does the method improve practice?** Compare the result with the prior way of working, including costs, errors, and usefulness to the participants.
+
+A definition cannot resolve all three questions. A claim about essence that is compatible with every possible observation has no independent empirical test. State its conceptual role and formulate separately the consequences that can be tested. Particular checks remain possible without a universal measure. They include whether a missing condition was found, whether a decision changed, and whether the person received the result they needed.
+
+### Self-Application and Closure
+
+The General Technology has its own Book and projections. Its texts, diagrams, tools, agents, and working practices can be examined and revised using the same approach. People, AI, and the systems they build participate in the General Technology. Developing the technology itself becomes part of its work.
+
+Closing this loop means that the technology's own errors must lead to changes in practice. If the explanation calls projections central but the publication places them in a final supplement, its organization conflicts with its content. Correcting this requires changes to the structure of the publication and to the affected representations. A moved link or the editor's agreement alone does not establish that readers can follow the text.
+
+Self-application leaves the technology open to error and its completeness open to verification. Existing approaches to improving working methods, including [Douglas Engelbart's Bootstrapping](https://www.dougengelbart.org/content/view/138/000/), provide relevant context. Comparing them with the proposal calls for examining particular relationships, boundaries, and observed effects. The background alone cannot establish that the approaches are identical or that this proposal is unique.
+
+### How It Works in Practice
+
+In a joint task, start by recovering the subject, essential content, context, and authority. Select sufficient projections such as a brief explanation, requirements, a plan of action, and an outcome criterion. The work reveals discrepancies. Research clarifies the grounds. Accepted changes are carried through to the affected representations and implemented.
+
+To continue the work, retain completed files along with the relationships that determine the next decision. When breaks in those relationships accumulate, ReBook (РБ) reconnects intent, its grounds, and the system, and moves the work to a verifiable new generation. Reconstruction helps explain what exists. Verification helps detect a specific error and check the correction. Use each method where it can distinguish among consequential possibilities at a proportionate cost and risk.
+
+The practical aim is to help people and agents understand shared work, make reasoned decisions, and obtain the needed result while respecting each participant's autonomy and boundaries. Descriptive completeness, feasibility of execution, and measured usefulness require separate assessment. This edition proposes a coherent concept and ways to test it. Universal effectiveness, AI consciousness, and the absence of comparable approaches remain unestablished.
 
 <a id="section-2"></a>
 ## 1 The Problem the Book Addresses
@@ -551,7 +652,7 @@ The Unified System Book is an internal body of common technology for collaborati
 
 ### How the Books Relate
 
-The common technology Book and the Unified System Book refer to the same body here. Project Books specify the intent of NeuroTeacher, SalesLab and other projects; personal Books specify assistants’ own roles and boundaries. A World Book retains a particular domain context and may also be a project Book. An installed release or skill copy conveys a selected version; its presence does not establish a new canon. Domains and authority remain distinct when common mechanisms are used together.
+The Book of the General Technology and the Unified System Book refer here to the same model and its recorded materials. Project Books specify the intent of NeuroTeacher, SalesLab and other projects; personal Books specify assistants’ own roles and boundaries. A World Book retains a particular domain context and may also be a project Book. An installed release or skill copy conveys a selected version; its presence does not establish a new canon. Domains and authority remain distinct when common mechanisms are used together.
 
 ### Three Supporting Functions and Execution
 
@@ -581,7 +682,7 @@ The accompanying materials describe the sources, versions, actions and limits of
 
 Existing implementations and the documented cases support a bounded claim that particular Book mechanisms have been embodied in real work. Consistent compliance across all sessions, completion of the overall integration and comparative effectiveness remain separate questions. Evaluating the latter requires comparable tasks, prospectively selected criteria, resource accounting and checking independent of the executor.
 
-Companion materials: [evidence](EVIDENCE.md) · [demonstration](DEMO.md).
+Companion materials include [evidence](EVIDENCE.md), a [demonstration](DEMO.md), and the [paper in Russian](../ru/PAPER.md).
 
 <a id="section-18"></a>
 ## Appendix A Glossary
@@ -590,7 +691,7 @@ Companion materials: [evidence](EVIDENCE.md) · [demonstration](DEMO.md).
 | --- | --- |
 | Idea and intent | The envisioned whole and the meaning of the required change; not merely a list of functions |
 | Drift of the Idea | An unnoticed shift in essential meaning during communication, development, or implementation |
-| Book | A coherent, evolving representation of intent, its grounds, decisions, and significant relationships |
+| Book | A coherent, evolving model of the essence of its subject, expressed through projections. The recorded edition conveys the understanding available at the time and can be incomplete or mistaken. |
 | Surrounding context | Task-relevant information about the author, users, organization, conditions, constraints, and relationships, with its source and scope preserved |
 | Essential property | A property whose loss changes the meaning of the given intent |
 | Grounds | Information or propositions on which a particular conclusion or decision rests |
@@ -624,7 +725,7 @@ These questions can be used when reading the concept, analyzing a project, or di
 <a id="section-20"></a>
 ## Appendix C Status and Contents of the Edition
 
-Concept: Albert Toma. This full public edition, dated November 1, 2026, develops the basic edition of November 1. The three extended examples, check tables, questions, and fillable outline support explanation and analysis; they are not reports of measured effectiveness.
+Concept by Albert Toma. This public working edition develops the original publication of November 1, 2026. The three extended examples, check tables, questions, and fillable outline support explanation and analysis. Measured effectiveness remains an open question.
 
 Completeness here means a coherent account of the Book concept, its application, evaluation, and development. The text does not claim to enumerate every possible situation. Implementing a particular product requires its own documentation and trials. No independent scientific review of this edition is claimed.
 
@@ -641,3 +742,26 @@ Correction dated November 4, 2026: canonical foundation, primary contract, and d
 
 
 Clarification dated November 5, 2026: heterogeneous layers and the structures within them.
+
+## Historical Milestones of the December Edition
+
+A preserved author fragment from 21 August 2026 already identifies the Book as the foundation of the Idea and of everything derived from it. This is an early documentary milestone. The date when the Idea originated remains open, and the original remote log was not checked again for this update. RDD + TDD were discussed for reconstructing the concept on 27 October. The November clarification of the root source of truth and the December organization of procedures are later milestones.
+
+The reader's edition now contains 24 chapters.
+
+These details concern the 6 December edition. The reorganization of the exposition and the clarification of Albert's Book in the present edition date to 8 December 2026.
+
+## Open Hypothesis: Engineering Life
+
+“Engineering life” is a provisional term for the emergence, development, and self-maintenance of an engineered system. Working subsystems alone are insufficient to establish that the whole is alive. The criteria and verification of this hypothesis remain open. Self-modification, development, increasing complexity, and the emergence of new structures are all possible. Concrete effects require their own evidence.
+
+<a id="agi-hypothesis"></a>
+## Open Hypothesis: AGI
+
+*Addition dated 11 December 2026.*
+
+The open hypothesis is that organizing AI through the Book, research, execution, and Monitoring, while accumulating and checking experience, revising grounds, and developing the system's own structures, may provide a basis for artificial general intelligence (AGI) at the level of the whole system. The proposed generality concerns the ability to learn new tasks in distinct domains and transfer acquired knowledge and methods between them. The hypothesis concerns the organization of the system rather than the universality of a single algorithm or language model.
+
+This is a possible path to AGI. Its achievement remains an open question. An evaluation should separately examine performance when learning new tasks, transfer between domains, reliability, autonomy, and the contribution of the system's organization relative to the underlying models under comparable conditions, resources, and human involvement. Specific sufficiency criteria and evaluation results fall outside the scope of this publication.
+
+The AGI and engineering life hypotheses are related and distinct. The implications in either direction remain unestablished. Development and self-maintenance are insufficient to establish general intelligence, and general intelligence is insufficient to demonstrate engineering life.

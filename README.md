@@ -11,7 +11,7 @@
 - **Понять замысел.** [Краткая концепция](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/BOOK-CONCEPT.html) · [English introduction](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/BOOK-CONCEPT.html).
 - **Попробовать на задаче.** [Учебная демонстрация](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/DEMO.html) · [Worked example](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/DEMO.html).
 - **Проверить практику.** [Свидетельства](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/EVIDENCE.html) · [Evidence](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/EVIDENCE.html).
-- **Читать полную редакцию.** [Текущая русская редакция](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/BOOK.html) · [PDF](ru/BOOK.pdf) · [Earlier English full edition](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/BOOK.html) · [English PDF with the December supplement](https://doi.org/10.5281/zenodo.25127077).
+- **Читать полную редакцию.** [Текущая русская редакция](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/ru/BOOK.html) · [PDF](ru/BOOK.pdf) · [Current English full edition](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AI-4x4/book-concept-publication/main/en/BOOK.html) · [English PDF](en/BOOK.pdf).
 
 <details>
 <summary>История и состав выпусков / Edition history</summary>
@@ -49,20 +49,20 @@ Confirmed corrections only. New identity definitions, recovery formalism and sha
 - [Книга простыми словами: 24 главы](ru/BOOK-FOR-EVERYONE.html) · [PDF](ru/BOOK-FOR-EVERYONE.pdf).
 - [Состав и границы обновления](CHANGES-2026-12-06.md).
 
-Декабрьское дополнение подготовлено по-русски; English materials retain their published November edition. Прежние материалы и благодарности сохранены. Отсутствие аналогов и универсальная эффективность не утверждаются.
+В этом выпуске декабрьское дополнение вышло по-русски. Прежние материалы и благодарности сохранены. Отсутствие аналогов и универсальная эффективность не утверждаются.
 
 ## Начните с общей основы / Start with the common foundation
 
 **Книга — связная, развивающаяся модель сути своего предмета. Она раскрывается через проекции.** Книга Альберта, Книга Кена и Книга Общей Технологии рассматриваются по общему принципу. Записанные редакции могут быть неполными и ошибочными; концепция и её практическая полезность подлежат проверке.
 
 - [Краткая концепция](ru/BOOK-CONCEPT.md) · [English introduction](en/BOOK-CONCEPT.md).
-- [Полная актуальная редакция](ru/BOOK.html) · [PDF](ru/BOOK.pdf) · [Markdown](ru/BOOK.md).
+- [Полная актуальная редакция](ru/BOOK.html) · [PDF](ru/BOOK.pdf) · [Markdown](ru/BOOK.md) · [English full edition](en/BOOK.html) · [English PDF](en/BOOK.pdf).
 - [Книга простыми словами](ru/BOOK-FOR-EVERYONE.html) · [PDF](ru/BOOK-FOR-EVERYONE.pdf).
 - [Что изменилось и что проверено](CHANGES-2026-12-08.md).
 
-Исходная публикация — 1 ноября; основная мысль об общих проекциях — 6 декабря; пересборка изложения и уточнения — **8 декабря 2026 года**. Английское введение обновлено; остальные английские развёрнутые материалы сохраняют ноябрьскую редакцию. Профессиональная статья PAPER и отдельные прежние дополнения ниже — исторические материалы с собственными датами. Они не являются синхронной редакцией нового текста.
+Исходная публикация — 1 ноября; основная мысль об общих проекциях — 6 декабря; пересборка изложения и уточнения — **8 декабря 2026 года**. Краткая концепция и полная рабочая редакция доступны на русском и английском. Профессиональная статья PAPER и отдельные прежние дополнения ниже — исторические материалы с собственными датами. Они не являются синхронной редакцией нового текста.
 
-The English introduction reflects the revised foundation. Earlier English long-form documents and the professional paper retain their historical editions. The current complete revised account is in Russian.
+**The Book is a coherent, evolving model of the essence of its subject. It is expressed through projections.** The introduction and the full working edition are available in Russian and English. The professional paper and the separate historical supplements retain their own edition dates.
 
 ## Предыдущие материалы / Earlier materials
 
