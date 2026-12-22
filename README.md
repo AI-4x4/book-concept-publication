@@ -94,6 +94,10 @@ How to preserve canon, grounds, acceptance, error prevention, and monitoring wit
 
 [Полная редакция: применение в разработке](ru/BOOK.html#executable-projections) · [Атлас проекций](ru/ATLAS-PROJECTIONS.html#executable-projections) · [Состав обновления / Update notes](CHANGES-2026-12-19.md).
 
+## Приёмка и Мониторинг / Acceptance and Monitoring · 22 December 2026
+
+[Как проверить результат по исполняемой проекции / Checking outcomes with an executable projection](CHANGES-2026-12-22.md)
+
 ## Полная редакция / Full edition
 
 - [Читать по-русски](ru/BOOK.md) · [Read in English](en/BOOK.md)
